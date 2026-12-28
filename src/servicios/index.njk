@@ -1,46 +1,36 @@
 ---
 layout: layouts/base.njk
 permalink: /servicios/
-title: "Servicios de odontología estética y ortodoncia"
-description: "Alineadores invisibles, carillas, blanqueamiento, coronas, implantes y más. Equipo interdisciplinario en Palermo Chico, Buenos Aires. Por Dra. Daniela Tkach."
+updated: "2026-12-28"
+enUrl: /en/services/
+title: "Servicios de ortodoncia, implantes y estética dental"
+description: "Alineadores invisibles, implantes dentales, carillas 3D, coronas en zirconio y disilicato de litio, rehabilitación y odontología general en Palermo Chico. Dra. Daniela Tkach."
 h1: Servicios
+hreflang:
+  - { lang: "es-AR", url: "/servicios/" }
+  - { lang: "en", url: "/en/services/" }
+  - { lang: "x-default", url: "/servicios/" }
 ---
-{% set waUrl = "https://wa.me/" + site.whatsappNumber + "?text=" + (site.whatsappDefaultText | urlencode) %}
-
 <section class="services-hero">
     <div class="container">
-        <span class="eyebrow">Portfolio completo</span>
-        <h1>No solo alineadores</h1>
-        <p class="section-lead" style="text-align: left; margin: 12px 0 0;">Dra. Daniela Tkach y un equipo interdisciplinario que cubre estética, prevención y rehabilitación. Una sola consulta, todas las soluciones.</p>
+        <span class="eyebrow">Todos los servicios</span>
+        <h1>Alineadores y mucho más</h1>
+        <p class="section-lead">La Dra. Daniela Tkach y su equipo cubren ortodoncia, implantes, estética y odontología general. Una sola consulta para ver todo junto.</p>
+        <nav class="group-chips" aria-label="Ir a">
+            {% for g in services.groups %}<a href="#{{ g.key }}">{{ g.title }}</a>{% endfor %}
+        </nav>
     </div>
 </section>
 
-<section class="container" style="padding: 64px 0;">
-    <div class="services-grid">
-        {% for s in services.items %}
-        <article class="service-card{% if s.flagship %} service-flagship{% endif %}">
-            <div class="service-icon">{{ s.icon }}</div>
-            {% if s.flagship %}<span class="service-badge">Flagship</span>{% endif %}
-            <span class="service-tagline">{{ s.tagline }}</span>
-            <h2 class="service-title">{{ s.title }}</h2>
-            <p class="service-desc">{{ s.description }}</p>
-            {% if s.link %}
-            <a href="{{ s.link }}" class="service-link" data-cta="service-{{ s.key }}">{{ s.linkText or "Ver más" }} →</a>
-            {% endif %}
-        </article>
-        {% endfor %}
-    </div>
-</section>
+{% set groups = services.groups %}
+{% include "partials/services-groups.njk" %}
 
-<section class="section-alt" style="padding: 80px 0;">
-    <div class="container" style="text-align: center;">
+<section class="contact">
+    <div class="container">
         <h2>¿No estás seguro de qué necesitás?</h2>
-        <p class="section-lead">En la consulta inicial revisamos todo: ortodoncia, estética, salud general de la boca. Salís con un plan claro.</p>
-        <div class="cta-row-center cta-row-stack" style="margin-top: 24px;">
-            <a href="{{ site.docturnoUrl }}" target="_blank" rel="noopener" class="btn btn-primary btn-lg" data-cta="docturno-servicios">Agendar evaluación</a>
-            <a href="{{ waUrl }}" target="_blank" rel="noopener" class="btn btn-secondary btn-lg btn-whatsapp-contact" data-cta="whatsapp-servicios">
-                <img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon" loading="lazy"> Consultar por WhatsApp
-            </a>
-        </div>
+        <p class="section-lead">Contanos qué te molesta y mandanos una foto. En la consulta inicial revisamos todo: ortodoncia, estética y salud general de la boca. Salís con un plan claro.</p>
+        {% set variant = "servicios" %}
+        {% include "partials/cta-buttons.njk" %}
+        {% include "partials/contact-info.njk" %}
     </div>
 </section>

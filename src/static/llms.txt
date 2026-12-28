@@ -1,31 +1,32 @@
 # NomadAligners
 
-> Clínica de ortodoncia invisible y odontología estética en Palermo Chico (Buenos Aires, Argentina). Dirigida por la Dra. Daniela Tkach, certificada Invisalign con 17+ años de experiencia clínica. Atendemos pacientes de CABA, Zona Norte (San Isidro, Vicente López, Olivos, Tigre), interior del país (con red de dentistas socios) y turismo dental internacional.
+> Clínica de ortodoncia invisible, implantes y estética dental en Palermo Chico (Buenos Aires, Argentina). Dirigida por la Dra. Daniela Tkach, especialista en ortodoncia certificada Invisalign, con 18 años de experiencia clínica (14 con alineadores). Atendemos pacientes de CABA, Zona Norte (San Isidro, Vicente López, Olivos, Tigre), interior del país (con red de dentistas socios) y turismo dental internacional.
 
 ## Información clave (NAP)
 
 - **Nombre**: NomadAligners (también conocida como Estética Dental y Ortodoncia)
 - **Dirección**: República de la India 2731, Palermo Chico, Buenos Aires, CABA, Argentina
-- **Teléfono / WhatsApp**: +54 9 11 2889 2043
+- **Teléfono / WhatsApp**: +54 9 11 2889 2043 (WhatsApp es el canal recomendado para consultas y turnos)
 - **Email**: hola@nomadaligners.com
 - **Reservas online**: https://paciente.docturno.com/agenda/ortodonciafast/tkach-daniela
 - **Smile preview AI (Invisalign SmileView)**: https://providerbio-latam.invisalign.com/sv/c22755130
-- **Google rating**: 4.9 / 5 (123 reseñas)
+- **Google rating**: 4.8 / 5 (más de 160 reseñas, diciembre de 2026)
 - **Instagram**: @nomadaligners, @smilerunners (sub-marca para corredores)
 
 ## Programas especiales
 
 - **NomadAligners Express**: para pacientes en tránsito por Buenos Aires (turismo dental, nómades digitales, viajeros). Escaneo digital en la primera visita y, en la entrega del día 5, el paciente se lleva **todos los alineadores del tratamiento** en una sola entrega presencial. Después seguimiento por teleconsulta desde donde esté. **No se hacen envíos por correo** — el paciente retira todo en el consultorio.
-- **SmileRunners**: programa para corredores y atletas. Turnos flexibles alrededor de entrenamientos y carreras, teleconsulta para viajes, race-day kit.
+- **SmileRunners**: programa para corredores y atletas, armado por la Dra. Tkach, Six Star Finisher (completó las seis World Marathon Majors). Turnos flexibles alrededor de entrenamientos y carreras, teleconsulta para viajes, race-day kit.
 
 ## Servicios principales
 
 - **Alineadores invisibles (Invisalign)**: tratamiento de ortodoncia con alineadores transparentes y planificación digital. Escaneo digital en la primera visita, primeros alineadores en la segunda.
-- **Carillas dentales**: porcelana o composite para mejorar forma/color/tamaño de los dientes anteriores.
+- **Carillas 3D**: diseño digital, en disilicato de litio, zirconio o feldespática según el espesor que pida el caso.
 - **Blanqueamiento dental**: ambulatorio (en casa) o en consultorio.
-- **Coronas de porcelana**: con escáner digital, instalación en 7 días.
-- **Implantes dentales**: cirugía y rehabilitación coordinadas por el equipo.
-- **Rehabilitación protésica**: coronas, puentes, prótesis fijas o removibles.
+- **Coronas dentales y sobre implantes**: con escáner digital, en disilicato de litio o zirconio.
+- **Implantes dentales**: colocados por la Dra. Tkach (según el caso, junto con otro colega del equipo), con ortodoncia previa cuando hay que recuperar el espacio. Pacientes que viajan: en general, dos viajes.
+- **Rehabilitación odontológica**: implantes, coronas, puentes y prótesis en un plan por etapas.
+- **Odontología general**: controles, limpieza, caries y arreglos.
 - **Periodoncia**: tratamiento de encías por periodoncista del equipo.
 - **Fonoaudiología**: reeducación de la deglución atípica y posición lingual.
 - **Teleconsulta**: seguimiento remoto para pacientes que viajan o viven lejos.
@@ -42,6 +43,10 @@
 - Inicio (ES): https://nomadaligners.com/
 - Inicio (EN): https://nomadaligners.com/en/
 - Servicios completos (ES): https://nomadaligners.com/servicios/
+- Implantes dentales (ES): https://nomadaligners.com/implantes-dentales/
+- Dental implants (EN): https://nomadaligners.com/en/dental-implants/
+- Carillas 3D y coronas (ES): https://nomadaligners.com/carillas-y-coronas/
+- 3D veneers and crowns (EN): https://nomadaligners.com/en/veneers-and-crowns/
 - Services (EN): https://nomadaligners.com/en/services/
 - Precios y forma de pago: https://nomadaligners.com/ortodoncia-invisible-precios/
 - Sobre la Dra. Tkach (ES): https://nomadaligners.com/nosotros/
@@ -78,4 +83,4 @@
 
 ## Última actualización
 
-2026-05
+2026-12

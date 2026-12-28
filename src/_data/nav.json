@@ -2,11 +2,23 @@
   "main": [
     { "label": "Evaluá tu mordida", "url": "/#evalua" },
     { "label": "Servicios", "url": "/servicios/" },
+    { "label": "Implantes", "url": "/implantes-dentales/" },
+    { "label": "SmileRunners", "url": "/smilerunners/" },
     { "label": "Precios", "url": "/ortodoncia-invisible-precios/" },
     { "label": "Nosotros", "url": "/nosotros/" },
     { "label": "Contacto", "url": "/#contacto" }
   ],
   "footerGroups": [
+    {
+      "title": "Tratamientos",
+      "links": [
+        { "label": "Todos los servicios", "url": "/servicios/" },
+        { "label": "Implantes dentales", "url": "/implantes-dentales/" },
+        { "label": "Carillas y coronas", "url": "/carillas-y-coronas/" },
+        { "label": "Precio de alineadores", "url": "/ortodoncia-invisible-precios/" },
+        { "label": "SmileRunners, para corredores", "url": "/smilerunners/" }
+      ]
+    },
     {
       "title": "Casos",
       "links": [
@@ -23,13 +35,7 @@
         { "label": "Palermo (CABA)", "url": "/alineadores-invisibles-palermo/" },
         { "label": "Zona Norte", "url": "/alineadores-invisibles-zona-norte/" },
         { "label": "Teleconsulta", "url": "/teleconsulta-ortodoncia/" },
-        { "label": "Pacientes del interior", "url": "/pacientes-del-interior/" }
-      ]
-    },
-    {
-      "title": "Programas",
-      "links": [
-        { "label": "SmileRunners — para corredores", "url": "/smilerunners/" }
+        { "label": "Interior y viajeros", "url": "/pacientes-del-interior/" }
       ]
     },
     {

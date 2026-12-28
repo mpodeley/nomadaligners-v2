@@ -1,0 +1,148 @@
+{
+  "groups": [
+    {
+      "key": "orthodontics",
+      "title": "Orthodontics",
+      "lead": "What we do every day, with in-person and remote follow-up.",
+      "items": [
+        {
+          "key": "aligners",
+          "title": "Invisalign & clear aligners",
+          "tagline": "Our specialty",
+          "description": "Invisalign-certified planning, digital scan on your first visit, your first set of aligners on the second. Remote follow-ups while you travel.",
+          "icon": "✨",
+          "flagship": true,
+          "link": "/en/#evaluator",
+          "linkText": "Check your bite",
+          "waText": "Hi, I'd like to ask about clear aligners."
+        },
+        {
+          "key": "express",
+          "title": "NomadAligners Express",
+          "tagline": "For travelers and nomads",
+          "description": "Digital scan and priority manufacturing: on the day-5 pickup you take home every aligner of your treatment. Video follow-ups after you fly home, with no shipping involved.",
+          "icon": "🚀",
+          "link": "/en/#process",
+          "linkText": "See the plan",
+          "waText": "Hi, I'm interested in the NomadAligners Express plan. My dates in Buenos Aires are: "
+        },
+        {
+          "key": "teleconsultation",
+          "title": "Teleconsultation",
+          "tagline": "After you fly home",
+          "description": "Continue treatment from anywhere. Video check-ins, refinements coordinated remotely, and a schedule for switching to each new aligner.",
+          "icon": "📹",
+          "link": null,
+          "waText": "Hi, I'd like to schedule a video consultation. I live in: "
+        }
+      ]
+    },
+    {
+      "key": "implants-and-restorative",
+      "title": "Implants and restorative",
+      "lead": "To replace missing teeth or rebuild badly damaged ones, with your bite as part of the plan.",
+      "items": [
+        {
+          "key": "implants",
+          "title": "Dental implants",
+          "tagline": "Replace missing teeth",
+          "description": "Placed by Dr. Tkach, with digital planning. If the neighboring teeth have drifted, we open the space with aligners first.",
+          "icon": "🔩",
+          "link": "/en/dental-implants/",
+          "linkText": "How it works",
+          "waText": "Hi, I'd like to ask about dental implants. I live in: "
+        },
+        {
+          "key": "crowns",
+          "title": "Crowns, on teeth or implants",
+          "tagline": "Restore the tooth",
+          "description": "Made from a digital scan, on your own tooth or on an implant. Adjusted to your bite and matched to the teeth next to it.",
+          "icon": "👑",
+          "link": "/en/veneers-and-crowns/#crowns",
+          "linkText": "About crowns",
+          "waText": "Hi, I'd like to ask about a dental crown."
+        },
+        {
+          "key": "zirconia",
+          "title": "Zirconia restorations",
+          "tagline": "For high-load areas",
+          "description": "A very strong ceramic. We use it on molars, over implants, and for patients who clench.",
+          "icon": "🧱",
+          "link": "/en/veneers-and-crowns/#materials",
+          "linkText": "Compare materials",
+          "waText": "Hi, I'd like to ask about zirconia restorations."
+        },
+        {
+          "key": "rehabilitation",
+          "title": "Full rehabilitation",
+          "tagline": "Several teeth at once",
+          "description": "One plan for cases with several damaged or missing teeth: implants, crowns, bridges, or dentures, organized in stages.",
+          "icon": "🦷",
+          "link": null,
+          "waText": "Hi, I'd like to ask about a full-mouth rehabilitation."
+        }
+      ]
+    },
+    {
+      "key": "aesthetics",
+      "title": "Aesthetic dentistry",
+      "lead": "Shape, color, and proportion, once we know the foundation is healthy.",
+      "items": [
+        {
+          "key": "veneers-3d",
+          "title": "3D veneers",
+          "tagline": "Digital design",
+          "description": "We scan your mouth, design the smile on screen, and you see it before we start. No impression trays.",
+          "icon": "💎",
+          "link": "/en/veneers-and-crowns/",
+          "linkText": "How they are made",
+          "waText": "Hi, I'd like to ask about 3D veneers."
+        },
+        {
+          "key": "veneers-lithium-disilicate",
+          "title": "Lithium disilicate veneers",
+          "tagline": "Strength and a natural look",
+          "description": "A ceramic with good strength and an enamel-like appearance. We also work with zirconia and feldspathic porcelain, depending on the thickness your case needs.",
+          "icon": "🪞",
+          "link": "/en/veneers-and-crowns/#materials",
+          "linkText": "Compare materials",
+          "waText": "Hi, I'd like to ask about lithium disilicate veneers."
+        },
+        {
+          "key": "whitening",
+          "title": "Teeth whitening",
+          "tagline": "Brighter smile",
+          "description": "At home or in the office, with care for your enamel. If you are planning veneers, whitening comes first.",
+          "icon": "🌟",
+          "link": null,
+          "waText": "Hi, I'd like to ask about teeth whitening."
+        }
+      ]
+    },
+    {
+      "key": "general",
+      "title": "General dentistry",
+      "lead": "The foundation for everything else.",
+      "items": [
+        {
+          "key": "general",
+          "title": "General dentistry",
+          "tagline": "Prevention and check-ups",
+          "description": "Check-ups, cleanings, cavities, and fillings. A good first step if you have been on the road for a while and are due for a dentist.",
+          "icon": "🪥",
+          "link": null,
+          "waText": "Hi, I'd like to schedule a dental check-up."
+        },
+        {
+          "key": "periodontics",
+          "title": "Periodontics",
+          "tagline": "Gum health",
+          "description": "Deep cleaning and gum treatment with the team's periodontist. Healthy gums support teeth, veneers, and implants.",
+          "icon": "🌱",
+          "link": null,
+          "waText": "Hi, I'd like to ask about my gums."
+        }
+      ]
+    }
+  ]
+}

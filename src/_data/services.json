@@ -1,98 +1,169 @@
 {
-  "items": [
+  "groups": [
     {
-      "key": "alineadores",
-      "title": "Alineadores invisibles",
-      "tagline": "Nuestra especialidad",
-      "description": "Ortodoncia transparente con planificación digital. Escaneo en la primera visita, alineadores en la segunda. Certificada Invisalign.",
-      "icon": "✨",
-      "flagship": true,
-      "link": "/#evalua",
-      "linkText": "Evaluá tu mordida"
+      "key": "ortodoncia",
+      "title": "Ortodoncia",
+      "lead": "Lo que hacemos todos los días, con seguimiento presencial y a distancia.",
+      "items": [
+        {
+          "key": "alineadores",
+          "title": "Alineadores invisibles",
+          "tagline": "Nuestra especialidad",
+          "description": "Ortodoncia transparente con planificación digital. Escaneo en la primera visita, alineadores en la segunda. Certificada Invisalign.",
+          "icon": "✨",
+          "flagship": true,
+          "link": "/#evalua",
+          "linkText": "Evaluá tu mordida",
+          "waText": "Hola, quiero consultar por alineadores invisibles."
+        },
+        {
+          "key": "express",
+          "title": "NomadAligners Express",
+          "tagline": "Para viajeros y nómades",
+          "description": "Escaneo digital y planificación priorizada: en la entrega del día 5 te llevás todos los alineadores del tratamiento. Seguimos por teleconsulta, sin viajes intermedios.",
+          "icon": "🚀",
+          "link": "/pacientes-del-interior/",
+          "linkText": "Ver el plan Express",
+          "waText": "Hola, me interesa el plan NomadAligners Express. Voy a estar en Buenos Aires del: "
+        },
+        {
+          "key": "teleconsulta",
+          "title": "Teleconsulta",
+          "tagline": "Seguimiento remoto",
+          "description": "Controles por video para pacientes que viajan o viven lejos. Funciona en combinación con visitas presenciales.",
+          "icon": "📹",
+          "link": "/teleconsulta-ortodoncia/",
+          "linkText": "Cómo funciona",
+          "waText": "Hola, quiero coordinar una teleconsulta. Vivo en: "
+        },
+        {
+          "key": "contenciones",
+          "title": "Contenciones",
+          "tagline": "Mantener el resultado",
+          "description": "Retenedores fijos o removibles después de la ortodoncia. Renovación cada 4–6 meses según uso.",
+          "icon": "🛡️",
+          "link": "/contenciones.html",
+          "linkText": "Cómo se usan",
+          "waText": "Hola, quiero consultar por contenciones."
+        },
+        {
+          "key": "fonoaudiologia",
+          "title": "Fonoaudiología",
+          "tagline": "Hábitos linguales",
+          "description": "Reeducación de la deglución atípica y el empuje lingual con la fonoaudióloga del equipo. Ayuda a sostener el resultado en mordidas abiertas.",
+          "icon": "👅",
+          "link": "/fonoaudiologia.html",
+          "linkText": "Ejercicios guiados",
+          "waText": "Hola, quiero consultar por fonoaudiología."
+        }
+      ]
     },
     {
-      "key": "express",
-      "title": "NomadAligners Express",
-      "tagline": "Scan-to-aligners en 5 días",
-      "description": "Para viajeros y pacientes en tránsito por Buenos Aires. Escaneo digital y planificación priorizada: en la entrega del día 5 te llevás todos los alineadores del tratamiento. Seguimiento por teleconsulta — sin viajes intermedios.",
-      "icon": "🚀",
-      "link": "/pacientes-del-interior/",
-      "linkText": "Ver el plan Express"
+      "key": "implantes-y-rehabilitacion",
+      "title": "Implantes y rehabilitación",
+      "lead": "Para reponer dientes que faltan o reconstruir los que están muy dañados, con la mordida incluida en el plan.",
+      "items": [
+        {
+          "key": "implantes",
+          "title": "Implantes dentales",
+          "tagline": "Reponer dientes perdidos",
+          "description": "Los coloca la Dra. Tkach, con planificación digital. Si los dientes vecinos se corrieron, primero recuperamos el espacio con alineadores.",
+          "icon": "🔩",
+          "link": "/implantes-dentales/",
+          "linkText": "Cómo es el tratamiento",
+          "waText": "Hola, quiero consultar por implantes dentales. Vivo en: "
+        },
+        {
+          "key": "coronas",
+          "title": "Coronas dentales y sobre implantes",
+          "tagline": "Recuperar la pieza",
+          "description": "Coronas hechas con escáner digital, sobre tu propio diente o sobre un implante. Se ajustan a tu mordida y al color de los dientes vecinos.",
+          "icon": "👑",
+          "link": "/carillas-y-coronas/#coronas",
+          "linkText": "Ver coronas",
+          "waText": "Hola, quiero consultar por una corona dental."
+        },
+        {
+          "key": "zirconio",
+          "title": "Restauraciones en zirconio",
+          "tagline": "Para zonas de mucha carga",
+          "description": "Un cerámico muy resistente. Lo usamos en muelas, sobre implantes y en pacientes que aprietan los dientes.",
+          "icon": "🧱",
+          "link": "/carillas-y-coronas/#materiales",
+          "linkText": "Comparar materiales",
+          "waText": "Hola, quiero consultar por restauraciones en zirconio."
+        },
+        {
+          "key": "rehabilitacion",
+          "title": "Rehabilitación odontológica",
+          "tagline": "Varias piezas a la vez",
+          "description": "Un plan completo cuando hay varios dientes comprometidos: implantes, coronas, puentes o prótesis, ordenados por etapas.",
+          "icon": "🦷",
+          "link": null,
+          "waText": "Hola, quiero consultar por una rehabilitación de varias piezas."
+        }
+      ]
     },
     {
-      "key": "carillas",
-      "title": "Carillas dentales",
-      "tagline": "Estética dental",
-      "description": "Carillas de porcelana o composite para transformar la forma, el color o el tamaño de tus dientes con mínima preparación.",
-      "icon": "💎",
-      "link": null
+      "key": "estetica",
+      "title": "Estética dental",
+      "lead": "Forma, color y proporción, después de revisar que la base esté sana.",
+      "items": [
+        {
+          "key": "carillas-3d",
+          "title": "Carillas 3D",
+          "tagline": "Diseño digital",
+          "description": "Escaneamos tu boca, diseñamos la sonrisa en computadora y la ves antes de empezar. Sin moldes ni pasta.",
+          "icon": "💎",
+          "link": "/carillas-y-coronas/",
+          "linkText": "Cómo se hacen",
+          "waText": "Hola, quiero consultar por carillas 3D."
+        },
+        {
+          "key": "carillas-disilicato",
+          "title": "Carillas de disilicato de litio",
+          "tagline": "Resistencia y naturalidad",
+          "description": "Una cerámica que combina buena resistencia con un aspecto muy parecido al del esmalte. También trabajamos con zirconio y feldespática, según el espesor que pida tu caso.",
+          "icon": "🪞",
+          "link": "/carillas-y-coronas/#materiales",
+          "linkText": "Comparar materiales",
+          "waText": "Hola, quiero consultar por carillas de disilicato de litio."
+        },
+        {
+          "key": "blanqueamiento",
+          "title": "Blanqueamiento",
+          "tagline": "Tu sonrisa, más luminosa",
+          "description": "En casa o en el consultorio, según tu caso y cuidando el esmalte. Si vas a hacerte carillas, conviene blanquear antes.",
+          "icon": "🌟",
+          "link": null,
+          "waText": "Hola, quiero consultar por blanqueamiento."
+        }
+      ]
     },
     {
-      "key": "blanqueamiento",
-      "title": "Blanqueamiento",
-      "tagline": "Tu sonrisa, más luminosa",
-      "description": "Blanqueamiento ambulatorio o en consultorio según tu caso. Resultados visibles y duraderos con cuidado del esmalte.",
-      "icon": "🌟",
-      "link": null
-    },
-    {
-      "key": "coronas",
-      "title": "Coronas de porcelana",
-      "tagline": "Instalación en 7 días",
-      "description": "Coronas de porcelana pura con escáner digital. Diseño, fabricación y colocación en una sola semana.",
-      "icon": "👑",
-      "link": null
-    },
-    {
-      "key": "implantes",
-      "title": "Implantología",
-      "tagline": "Reemplazar dientes perdidos",
-      "description": "Implantes dentales con planificación digital, en colaboración con cirujanos del equipo. Estética y función completa.",
-      "icon": "🔩",
-      "link": null
-    },
-    {
-      "key": "rehabilitacion",
-      "title": "Rehabilitación protésica",
-      "tagline": "Casos complejos",
-      "description": "Coronas, puentes y prótesis fijas o removibles para devolver función estética cuando hay múltiples piezas comprometidas.",
-      "icon": "🦷",
-      "link": null
-    },
-    {
-      "key": "periodoncia",
-      "title": "Periodoncia",
-      "tagline": "Salud de la encía",
-      "description": "Limpieza profunda y tratamiento de enfermedades periodontales con periodoncista del equipo. Base para cualquier tratamiento estético.",
-      "icon": "🌱",
-      "link": null
-    },
-    {
-      "key": "contenciones",
-      "title": "Contenciones",
-      "tagline": "Mantener el resultado",
-      "description": "Retenedores fijos o removibles tras el tratamiento de ortodoncia. Renovación cada 4-6 meses según uso.",
-      "icon": "🛡️",
-      "link": "/contenciones.html",
-      "linkText": "Cómo se usan"
-    },
-    {
-      "key": "fonoaudiologia",
-      "title": "Fonoaudiología",
-      "tagline": "Hábitos linguales",
-      "description": "Reeducación de la deglución atípica y empuje lingual con fonoaudióloga del equipo. Clave en casos de mordida abierta.",
-      "icon": "👅",
-      "link": "/fonoaudiologia.html",
-      "linkText": "Ejercicios guiados"
-    },
-    {
-      "key": "teleconsulta",
-      "title": "Teleconsulta",
-      "tagline": "Seguimiento remoto",
-      "description": "Controles por video para pacientes que viajan o viven lejos. Funciona en combinación con visitas presenciales.",
-      "icon": "📹",
-      "link": "/teleconsulta-ortodoncia/",
-      "linkText": "Cómo funciona"
+      "key": "general",
+      "title": "Odontología general",
+      "lead": "La base de todo lo demás.",
+      "items": [
+        {
+          "key": "general",
+          "title": "Odontología general",
+          "tagline": "Prevención y controles",
+          "description": "Controles, limpieza, caries y arreglos. También es el primer paso si hace mucho que no vas al dentista y no sabés por dónde empezar.",
+          "icon": "🪥",
+          "link": null,
+          "waText": "Hola, quiero coordinar un control odontológico."
+        },
+        {
+          "key": "periodoncia",
+          "title": "Periodoncia",
+          "tagline": "Salud de la encía",
+          "description": "Limpieza profunda y tratamiento de encías con periodoncista del equipo. Una encía sana sostiene dientes, carillas e implantes.",
+          "icon": "🌱",
+          "link": null,
+          "waText": "Hola, quiero consultar por mis encías."
+        }
+      ]
     }
   ]
 }

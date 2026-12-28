@@ -1,0 +1,24 @@
+{# Expects `groups` (services.groups or servicesEn.groups) #}
+{% set isEn = lang === "en" %}
+{% for g in groups %}
+<section class="service-group{% if loop.index0 % 2 %} section-alt{% endif %}" id="{{ g.key }}">
+    <div class="container">
+        <h2>{{ g.title }}</h2>
+        <p class="service-group-lead">{{ g.lead }}</p>
+        <div class="services-grid{% if g.items | length in [2, 4] %} services-grid-2{% endif %}">
+            {% for s in g.items %}
+            <article class="service-card{% if s.flagship %} service-flagship{% endif %}">
+                <div class="service-icon">{{ s.icon }}</div>
+                <span class="service-tagline">{{ s.tagline }}</span>
+                <h3 class="service-title">{{ s.title }}</h3>
+                <p class="service-desc">{{ s.description }}</p>
+                <div class="service-actions">
+                    <a href="{{ s.waText | waLink }}" target="_blank" rel="noopener" class="btn-wa-small" data-cta="whatsapp-service-{{ s.key }}{{ '-en' if isEn }}"><img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon" loading="lazy"> {{ "Ask us" if isEn else "Consultar" }}</a>
+                    {% if s.link %}<a href="{{ s.link }}" class="service-link" data-cta="service-{{ s.key }}{{ '-en' if isEn }}">{{ s.linkText }} →</a>{% endif %}
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endfor %}

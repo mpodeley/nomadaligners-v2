@@ -1,14 +1,14 @@
-{# Reusable CTA buttons. Pass `variant`: hero | section | contact #}
-{% set waText = waText or site.whatsappDefaultText %}
-{% set waUrl = "https://wa.me/" + site.whatsappNumber + "?text=" + (waText | urlencode) %}
+{# Reusable CTA buttons: WhatsApp first, online booking second.
+   Pass `variant`: hero | section | contact. Uses the page's `waText`. #}
+{% set isEn = lang === "en" %}
 <div class="contact-buttons{% if marginTop %} contact-buttons-mt{% endif %}">
-    <a href="{{ site.docturnoUrl }}" target="_blank" rel="noopener" class="btn btn-primary" data-cta="docturno-{{ variant or 'section' }}">{{ docturnoLabel or "Agendar turno" }}</a>
-    <a href="{{ waUrl }}" target="_blank" rel="noopener" class="btn btn-secondary btn-whatsapp-contact" data-cta="whatsapp-{{ variant or 'section' }}">
-        <img src="/img/WhatsApp.svg" alt="WhatsApp" class="whatsapp-icon" loading="lazy"> {{ waLabel or "WhatsApp" }}
+    <a href="{{ (waText or (site.whatsappDefaultTextEn if isEn else site.whatsappDefaultText)) | waLink }}" target="_blank" rel="noopener" class="btn btn-whatsapp-contact btn-lg" data-cta="whatsapp-{{ variant or 'section' }}{{ '-en' if isEn }}">
+        <img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon"> {{ waLabel or ("Message us on WhatsApp" if isEn else "Escribinos por WhatsApp") }}
     </a>
-    {% if showSmileView %}
-    <a href="{{ site.smileViewUrl }}?utm_source=site&utm_medium=cta&utm_campaign=smileview&utm_content={{ variant or 'section' }}" target="_blank" rel="noopener" class="btn btn-smileview" data-cta="smileview-{{ variant or 'section' }}">
-        ✨ {{ site.smileViewLabel }}
+    <a href="{{ site.docturnoUrl }}" target="_blank" rel="noopener" class="btn btn-secondary btn-lg" data-cta="docturno-{{ variant or 'section' }}{{ '-en' if isEn }}">{{ docturnoLabel or ("Book online" if isEn else "Agendar turno online") }}</a>
+    {% if showSmileView and not hideSmileView %}
+    <a href="{{ site.smileViewUrl }}?utm_source=site&utm_medium=cta&utm_campaign=smileview&utm_content={{ variant or 'section' }}" target="_blank" rel="noopener" class="btn btn-smileview btn-lg" data-cta="smileview-{{ variant or 'section' }}{{ '-en' if isEn }}">
+        ✨ {{ "Preview your new smile" if isEn else site.smileViewLabel }}
     </a>
     {% endif %}
 </div>

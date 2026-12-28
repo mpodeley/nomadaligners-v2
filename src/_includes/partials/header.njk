@@ -1,33 +1,22 @@
     <header class="header">
         <nav class="container nav">
-            <div class="hamburger" aria-label="Abrir menú" role="button" tabindex="0">
+            <button type="button" class="hamburger" aria-label="Abrir menú" aria-expanded="false">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
-            </div>
+            </button>
 
             <a href="/" class="logo">{{ site.name }}</a>
 
             <ul class="nav-menu">
                 {% for item in nav.main %}
-                  {% if item.dropdown %}
-                <li class="dropdown">
-                    <a href="#" class="dropbtn">{{ item.label }} ▾</a>
-                    <div class="dropdown-content">
-                      {% for sub in item.dropdown %}
-                        <a href="{{ sub.url }}">{{ sub.label }}</a>
-                      {% endfor %}
-                    </div>
-                </li>
-                  {% else %}
-                <li><a href="{{ item.url }}">{{ item.label }}</a></li>
-                  {% endif %}
+                <li><a href="{{ item.url }}"{% if item.url === page.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
                 {% endfor %}
-                <li><a href="/en/" lang="en" class="lang-switch" data-cta="lang-switch-to-en">🇺🇸 EN</a></li>
+                <li><a href="{{ enUrl or '/en/' }}" lang="en" class="lang-switch" data-cta="lang-switch-to-en">🇺🇸 EN</a></li>
             </ul>
 
-            <a href="https://wa.me/{{ site.whatsappNumber }}?text={{ site.whatsappDefaultText | urlencode }}" target="_blank" rel="noopener" class="btn-whatsapp-nav" aria-label="WhatsApp" data-cta="whatsapp-nav">
-                <img src="/img/WhatsApp.svg" alt="WhatsApp" class="whatsapp-icon">
+            <a href="{{ (waText or site.whatsappDefaultText) | waLink }}" target="_blank" rel="noopener" class="btn-whatsapp-nav" aria-label="Escribinos por WhatsApp" data-cta="whatsapp-nav">
+                <img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon">
             </a>
         </nav>
     </header>

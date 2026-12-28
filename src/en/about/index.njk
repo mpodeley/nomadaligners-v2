@@ -1,57 +1,65 @@
 ---
 layout: layouts/base.en.njk
 permalink: /en/about/
+updated: "2026-12-28"
+esUrl: /nosotros/
+hideSmileView: true
+waText: "Hi, I'd like to schedule a consultation with Dr. Tkach. I'm interested in: "
 lang: en
 ogLocale: en_US
-title: "About Dr. Daniela Tkach — Invisalign in Buenos Aires"
+title: "Dr. Daniela Tkach, orthodontist in Buenos Aires"
 title_suffix: false
-description: "Dr. Daniela Tkach — Invisalign-certified orthodontist with 17+ years of clinical experience in Buenos Aires. Premium care, English-speaking, interdisciplinary team."
-ogTitle: "Dr. Daniela Tkach — Invisalign provider in Palermo Chico"
-ogDescription: "17+ years of orthodontic experience. Invisalign-certified. English-speaking practice in Buenos Aires."
+description: "Dr. Daniela Tkach: Invisalign-certified orthodontist with 18 years of clinical experience, 14 with clear aligners. Implants and aesthetic dentistry in Palermo, Buenos Aires."
+ogTitle: "Dr. Daniela Tkach, Invisalign provider in Palermo Chico"
+ogDescription: "18 years of clinical experience. Invisalign-certified. English-speaking practice in Buenos Aires."
 hreflang:
   - { lang: "es-AR", url: "/nosotros/" }
   - { lang: "en", url: "/en/about/" }
   - { lang: "x-default", url: "/nosotros/" }
 ---
-{% set waUrl = "https://wa.me/" + site.whatsappNumber + "?text=" + ("Hi, I would like to schedule a consultation with Dr. Tkach." | urlencode) %}
 
 <section class="services-hero">
     <div class="container">
         <span class="eyebrow">English-speaking · Palermo Chico</span>
         <h1>Meet Dr. Daniela Tkach</h1>
-        <p class="section-lead" style="text-align: left; margin: 12px 0 0;">17+ years of clinical experience. Invisalign-certified. Working out of a fully digital clinic in Palermo Chico, with an interdisciplinary team for every case.</p>
+        <p class="section-lead" style="text-align: left; margin: 12px 0 0;">A University of Buenos Aires graduate and specialist in Orthodontics and Functional Orthopedics, with {{ site.yearsExperience }} years of clinical experience. She sees patients in Palermo Chico.</p>
     </div>
 </section>
 
 <section class="container about-flex" style="padding: 64px 0;">
     <img src="/img/dani_tkach.jpg" alt="Dr. Daniela Tkach" class="about-photo" loading="lazy">
     <div>
-        <h2>A clinical approach with depth</h2>
-        <p>Dr. Tkach specializes in <strong>orthodontics with clear aligners (Invisalign)</strong> and leads a multi-specialty team in Palermo Chico — one of Buenos Aires' most prestigious clinical districts.</p>
-        <p>Her practice combines <strong>digital planning, in-house technology, and a human approach</strong>. Every plan starts with a real conversation about what you want from your smile — never a fixed protocol.</p>
+        <h2>One mouth, one plan</h2>
+        <p>Orthodontics is her foundation, and she has worked with <strong>clear aligners for {{ site.yearsAligners }} years</strong>. Over time she added implants, veneers, and crowns, because many patients need both and it is simpler when someone looks at the whole mouth.</p>
+        <p>Every plan starts with a real conversation about what you want from your smile.</p>
+        <p>Outside the practice she runs marathons. She is a <strong>Six Star Finisher</strong> and created <a href="/en/smilerunners/">SmileRunners</a>, a program for patients who train.</p>
         <p>International patients are common: many come from neighboring countries or fly in for treatment, taking advantage of premium care at a fraction of US/EU prices.</p>
         <p class="muted" style="margin-top: 12px;">Argentine National Dental License No. 33.276 · Provincial License No. 32.846 · Member of ALADO, SEDO, SAO.</p>
     </div>
 </section>
 
-<section class="container cv-actions-row" style="padding: 0 0 0.5rem;">
-    <a href="#" class="btn btn-secondary" id="cv-print-btn" onclick="window.print(); return false;">📄 Download CV (PDF)</a>
-    <a href="mailto:{{ site.email }}" class="btn-text-link">Request a signed CV by email</a>
+<section class="container" style="padding-top: 0; padding-bottom: 3rem;">
+    {% include "partials/doctor-facts.njk" %}
+</section>
+
+<section class="container cv-actions-row" style="padding-top: 0; padding-bottom: 0.5rem;">
+    <button type="button" class="btn btn-secondary" id="cv-print-btn" onclick="window.print()">📄 Download CV (PDF)</button>
+    <a href="{{ "Hi, I'd like to request Dr. Tkach's signed CV." | waLink }}" target="_blank" rel="noopener" class="btn-text-link" data-cta="whatsapp-cv-en">Request a signed CV on WhatsApp</a>
 </section>
 
 <article class="cv container" style="padding: 1.5rem 0 1rem;">
 
     <section class="cv-section">
         <h2>Professional profile</h2>
-        <p>Orthodontist specialized in Orthodontics and Functional Orthopedics with over 17 years of clinical experience. Advanced training in digital orthodontics, clear-aligner systems (Invisalign, Keep Smiling, Line Up, All Right), oral implantology, and orofacial harmonization. Committed to continuous professional development and the integration of digital technology into clinical practice.</p>
+        <p>Orthodontist specialized in Orthodontics and Functional Orthopedics with {{ site.yearsExperience }} years of clinical experience. Advanced training in digital orthodontics, clear-aligner systems (Invisalign, Keep Smiling, Line Up, All Right), oral implantology, and orofacial harmonization.</p>
     </section>
 
     <section class="cv-section">
         <h2>Academic education</h2>
         <ul class="cv-list">
-            <li><strong>Specialist in Orthodontics and Functional Orthopedics</strong> — Argentine Dental Association (CAO). <em>Completed December 2013</em>.</li>
-            <li><strong>Doctor of Dental Medicine (Odontóloga)</strong> — School of Dentistry, University of Buenos Aires (UBA). <em>Graduated December 5, 2008. GPA 7/10.</em></li>
-            <li>Common Basic Cycle (CBC) — University of Buenos Aires, 2002. GPA 8/10.</li>
+            <li><strong>Specialization in Maxillofacial Prosthetics</strong>. <em>In progress</em>.</li>
+            <li><strong>Specialist in Orthodontics and Functional Orthopedics</strong> — Círculo Argentino de Odontología (CAO). <em>Completed December 2013</em>.</li>
+            <li><strong>Doctor of Dental Medicine (Odontóloga)</strong> — School of Dentistry, University of Buenos Aires (UBA). <em>Graduated December 5, 2008</em>.</li>
         </ul>
     </section>
 
@@ -172,24 +180,22 @@ hreflang:
         <h2 style="text-align:center;">Specialties &amp; team</h2>
         <p class="section-lead">All of these are coordinated under one roof.</p>
         <ul style="max-width: 720px; margin: 32px auto 0; list-style: none; padding: 0;">
-            <li style="padding: 12px 0; border-bottom: 1px solid var(--border-color);"><img src="/img/icon-check.svg" alt=""> <strong>Orthodontics with clear aligners</strong> — Invisalign provider, digital planning, in-house refinements.</li>
-            <li style="padding: 12px 0; border-bottom: 1px solid var(--border-color);"><img src="/img/icon-check.svg" alt=""> <strong>Aesthetic dentistry</strong> — porcelain veneers, in-office and take-home whitening.</li>
-            <li style="padding: 12px 0; border-bottom: 1px solid var(--border-color);"><img src="/img/icon-check.svg" alt=""> <strong>Restorative</strong> — porcelain crowns (7-day delivery), bridges, full-mouth rehabilitation.</li>
-            <li style="padding: 12px 0; border-bottom: 1px solid var(--border-color);"><img src="/img/icon-check.svg" alt=""> <strong>Implants</strong> — digitally planned, surgeon-placed, prosthetic finish on site.</li>
-            <li style="padding: 12px 0; border-bottom: 1px solid var(--border-color);"><img src="/img/icon-check.svg" alt=""> <strong>Periodontics</strong> — gum health treatment with the team's periodontist.</li>
-            <li style="padding: 12px 0;"><img src="/img/icon-check.svg" alt=""> <strong>Myofunctional therapy</strong> — for cases where tongue posture or breathing affects the bite.</li>
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--border-color);"><img src="/img/icon-check.svg" alt=""> <strong>Orthodontics with clear aligners</strong>: Invisalign provider, digital planning, refinements.</li>
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--border-color);"><img src="/img/icon-check.svg" alt=""> <strong>Aesthetic dentistry</strong>: 3D veneers and whitening.</li>
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--border-color);"><img src="/img/icon-check.svg" alt=""> <strong>Restorative</strong>: crowns in lithium disilicate and zirconia, bridges, full-mouth rehabilitation.</li>
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--border-color);"><img src="/img/icon-check.svg" alt=""> <strong>Implants</strong>: digitally planned and placed by Dr. Tkach, alongside another colleague when the case calls for it.</li>
+            <li style="padding: 12px 0; border-bottom: 1px solid var(--border-color);"><img src="/img/icon-check.svg" alt=""> <strong>Periodontics</strong>: gum treatment with the team's periodontist.</li>
+            <li style="padding: 12px 0;"><img src="/img/icon-check.svg" alt=""> <strong>Myofunctional therapy</strong>: for cases where tongue posture or breathing affects the bite.</li>
         </ul>
     </div>
 </section>
 
-<section class="container" style="padding: 80px 0; text-align: center;">
-    <h2>Talk to Dr. Tkach</h2>
-    <p class="section-lead">First consultation is a real conversation — not a sales pitch. We're happy to start with WhatsApp or video before you book a flight.</p>
-    <div class="cta-row-center cta-row-stack" style="margin-top: 24px;">
-        <a href="{{ site.docturnoUrl }}" target="_blank" rel="noopener" class="btn btn-primary btn-lg" data-cta="docturno-about-en">Book a consultation</a>
-        <a href="{{ waUrl }}" target="_blank" rel="noopener" class="btn btn-secondary btn-lg btn-whatsapp-contact" data-cta="whatsapp-about-en">
-            <img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon" loading="lazy"> WhatsApp Dr. Tkach
-        </a>
-        <a href="{{ site.smileViewUrl }}?utm_source=site&utm_medium=about&utm_campaign=smileview&utm_content=about-en" target="_blank" rel="noopener" class="btn btn-smileview btn-lg" data-cta="smileview-about-en">✨ Preview your new smile</a>
+<section class="contact">
+    <div class="container">
+        <h2>Talk to Dr. Tkach</h2>
+        <p class="section-lead">The first consultation is a real conversation. We are happy to start on WhatsApp or video before you book a flight.</p>
+        {% set variant = "about" %}
+        {% include "partials/cta-buttons.njk" %}
+        {% include "partials/contact-info.njk" %}
     </div>
 </section>

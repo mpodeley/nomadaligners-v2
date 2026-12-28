@@ -1,0 +1,54 @@
+{# Three-step drawing: drifted neighbors → space recovered → implant + crown.
+   Expects `captions` = [{title, text} x3]. Decorative: the captions carry the meaning. #}
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+        <g id="ip-tooth">
+            <path d="M-17,0 C-16,20 -9,52 -1,56 C8,52 16,20 17,0 Z" fill="#F3EAD7" stroke="#D9CBB0" stroke-width="1.5"/>
+            <path d="M-17,1 C-25,-14 -23,-38 -14,-43 C-8,-46 -4,-39 0,-39 C4,-39 8,-46 14,-43 C23,-38 25,-14 17,1 Z" fill="#FFFFFF" stroke="#CFC6B4" stroke-width="1.5"/>
+        </g>
+        <g id="ip-implant">
+            <path d="M-9,2 L9,2 L6,46 Q0,54 -6,46 Z" fill="#9AA7B5" stroke="#6B7785" stroke-width="1.5"/>
+            <path d="M-9,10 L9,14 M-8.5,18 L8.5,22 M-8,26 L8,30 M-7.4,34 L7.4,38" stroke="#6B7785" stroke-width="2" stroke-linecap="round"/>
+            <path d="M-6,3 L6,3 L5,-12 L-5,-12 Z" fill="#6B7785"/>
+            <path d="M-17,-1 C-25,-14 -23,-38 -14,-43 C-8,-46 -4,-39 0,-39 C4,-39 8,-46 14,-43 C23,-38 25,-14 17,-1 Z" fill="#E6F4F3" stroke="#0E7C7B" stroke-width="2.5"/>
+        </g>
+        <g id="ip-gum">
+            <path d="M0,86 C40,78 60,92 100,88 C140,84 200,92 260,86 L260,160 L0,160 Z" fill="#F3B9B0"/>
+            <path d="M0,104 C60,98 120,108 180,102 C220,100 240,104 260,102 L260,160 L0,160 Z" fill="#EBA398" opacity="0.6"/>
+        </g>
+    </defs>
+</svg>
+<div class="implant-plan">
+    <figure>
+        <svg viewBox="0 0 260 160" aria-hidden="true" focusable="false">
+            <use href="#ip-gum"/>
+            <use href="#ip-tooth" transform="translate(38 86)"/>
+            <use href="#ip-tooth" transform="translate(88 88) rotate(17)"/>
+            <use href="#ip-tooth" transform="translate(174 88) rotate(-17)"/>
+            <use href="#ip-tooth" transform="translate(224 86)"/>
+        </svg>
+        <figcaption><strong>{{ captions[0].title }}</strong>{{ captions[0].text }}</figcaption>
+    </figure>
+    <figure>
+        <svg viewBox="0 0 260 160" aria-hidden="true" focusable="false">
+            <use href="#ip-gum"/>
+            <use href="#ip-tooth" transform="translate(34 86)"/>
+            <use href="#ip-tooth" transform="translate(80 86)"/>
+            <use href="#ip-tooth" transform="translate(180 86)"/>
+            <use href="#ip-tooth" transform="translate(226 86)"/>
+            <path d="M8,80 C6,40 14,34 34,36 L226,36 C246,34 254,40 252,80" fill="#0E7C7B" fill-opacity="0.14" stroke="#0E7C7B" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <figcaption><strong>{{ captions[1].title }}</strong>{{ captions[1].text }}</figcaption>
+    </figure>
+    <figure>
+        <svg viewBox="0 0 260 160" aria-hidden="true" focusable="false">
+            <use href="#ip-gum"/>
+            <use href="#ip-tooth" transform="translate(34 86)"/>
+            <use href="#ip-tooth" transform="translate(80 86)"/>
+            <use href="#ip-implant" transform="translate(130 86)"/>
+            <use href="#ip-tooth" transform="translate(180 86)"/>
+            <use href="#ip-tooth" transform="translate(226 86)"/>
+        </svg>
+        <figcaption><strong>{{ captions[2].title }}</strong>{{ captions[2].text }}</figcaption>
+    </figure>
+</div>

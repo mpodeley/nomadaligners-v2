@@ -8,6 +8,11 @@
     {% if site.googleSiteVerification %}<meta name="google-site-verification" content="{{ site.googleSiteVerification }}">{% endif %}
     {% if site.bingSiteVerification %}<meta name="msvalidate.01" content="{{ site.bingSiteVerification }}">{% endif %}
 
+    {% if site.gaMeasurementId %}
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.gaMeasurementId }}"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '{{ site.gaMeasurementId }}');</script>
+    {% endif %}
+
     {% if hreflang %}
       {% for alt in hreflang %}
     <link rel="alternate" hreflang="{{ alt.lang }}" href="{{ site.baseUrl }}{{ alt.url }}">
@@ -37,11 +42,11 @@
     <script type="application/ld+json">{{ schema.dentist | jsonify | safe }}</script>
     <script type="application/ld+json">{{ schema.person | jsonify | safe }}</script>
     {% if page.url and page.url !== "/" and h1 %}
-    <script type="application/ld+json">{ "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Inicio", "item": "{{ site.baseUrl }}/" }, { "@type": "ListItem", "position": 2, "name": {{ h1 | jsonify | safe }}, "item": "{{ site.baseUrl }}{{ page.url }}" }] }</script>
-    <script type="application/ld+json">{ "@context": "https://schema.org", "@type": "MedicalWebPage", "name": {{ (h1 or title) | jsonify | safe }}, "headline": {{ (h1 or title) | jsonify | safe }}, "description": {{ description | jsonify | safe }}, "url": "{{ site.baseUrl }}{{ page.url }}", "inLanguage": "{{ lang or site.defaultLang }}", "datePublished": "{{ site.siteLastUpdatedISO }}", "dateModified": "{{ site.siteLastUpdatedISO }}", "author": { "@type": "Person", "name": {{ site.doctorName | jsonify | safe }}, "jobTitle": {{ site.doctorJobTitle | jsonify | safe }} }, "publisher": { "@id": "{{ site.baseUrl }}#dentist" }, "primaryImageOfPage": "{{ site.baseUrl }}{{ ogImage or site.ogImage }}", "isPartOf": { "@type": "WebSite", "name": {{ site.name | jsonify | safe }}, "url": "{{ site.baseUrl }}" }, "specialty": { "@type": "MedicalSpecialty", "name": "Orthodontic" }{% if faqs %}, "mainContentOfPage": { "@type": "WebPageElement", "speakable": { "@type": "SpeakableSpecification", "cssSelector": [".hero-content p", ".faq-answer"] } }{% endif %} }</script>
+    <script type="application/ld+json">{ "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "{{ 'Home' if lang === 'en' else 'Inicio' }}", "item": "{{ site.baseUrl }}{{ '/en/' if lang === 'en' else '/' }}" }, { "@type": "ListItem", "position": 2, "name": {{ h1 | jsonify | safe }}, "item": "{{ site.baseUrl }}{{ page.url }}" }] }</script>
+    <script type="application/ld+json">{ "@context": "https://schema.org", "@type": "MedicalWebPage", "name": {{ (h1 or title) | jsonify | safe }}, "headline": {{ (h1 or title) | jsonify | safe }}, "description": {{ description | jsonify | safe }}, "url": "{{ site.baseUrl }}{{ page.url }}", "inLanguage": "{{ lang or site.defaultLang }}", "datePublished": "{{ site.siteLastUpdatedISO }}", "dateModified": "{{ updated or site.siteLastUpdatedISO }}", "author": { "@type": "Person", "name": {{ site.doctorName | jsonify | safe }}, "jobTitle": {{ site.doctorJobTitle | jsonify | safe }} }, "publisher": { "@id": "{{ site.baseUrl }}#dentist" }, "primaryImageOfPage": "{{ site.baseUrl }}{{ ogImage or site.ogImage }}", "isPartOf": { "@type": "WebSite", "name": {{ site.name | jsonify | safe }}, "url": "{{ site.baseUrl }}" }, "specialty": { "@type": "MedicalSpecialty", "name": "{{ pageSpecialty or 'Orthodontic' }}" }{% if faqs %}, "mainContentOfPage": { "@type": "WebPageElement", "speakable": { "@type": "SpeakableSpecification", "cssSelector": [".hero-content p", ".faq-answer"] } }{% endif %} }</script>
     {% endif %}
     {% if faqs %}
-    <script type="application/ld+json">{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{% for f in faqs %}{ "@type": "Question", "name": {{ f.q | jsonify | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | jsonify | safe }} } }{% if not loop.last %},{% endif %}{% endfor %}] }</script>
+    <script type="application/ld+json">{ "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{% for f in faqs %}{ "@type": "Question", "name": {{ f.q | jsonify | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.a | plainText | jsonify | safe }} } }{% if not loop.last %},{% endif %}{% endfor %}] }</script>
     {% endif %}
     {% if extraSchema %}
       {% for s in extraSchema %}

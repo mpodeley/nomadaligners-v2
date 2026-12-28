@@ -1,12 +1,15 @@
 ---
 layout: layouts/base.en.njk
 permalink: /en/
+updated: "2026-12-28"
+esUrl: /
+waText: "Hi, I'd like to ask about a treatment in Buenos Aires.\nI'm interested in: \nMy dates are: "
 lang: en
 ogLocale: en_US
-title: "Invisalign in Buenos Aires — English-speaking Orthodontist | NomadAligners"
+title: "Invisalign in Buenos Aires, English-speaking orthodontist | NomadAligners"
 title_suffix: false
-description: "Invisible aligners in Buenos Aires by Invisalign-certified Dr. Daniela Tkach. Top-tier dental work at a fraction of US prices. English-speaking team. Located in Palermo Chico."
-ogTitle: "Invisalign in Buenos Aires — English-speaking dental clinic"
+description: "Clear aligners, dental implants, and veneers in Buenos Aires by Invisalign-certified Dr. Daniela Tkach. Planned around your travel dates. English-speaking. Palermo Chico."
+ogTitle: "Invisalign in Buenos Aires, English-speaking dental clinic"
 ogDescription: "Premium invisible orthodontics in Buenos Aires. Invisalign-certified. English-speaking practice."
 hreflang:
   - { lang: "es-AR", url: "/" }
@@ -14,33 +17,31 @@ hreflang:
   - { lang: "x-default", url: "/" }
 faqs: []
 ---
-{% set waUrl = "https://wa.me/" + site.whatsappNumber + "?text=" + ("Hi, I am visiting Buenos Aires and would like to ask about Invisalign treatment." | urlencode) %}
+{% set waUrl = waText | waLink %}
 {% set smileUrl = site.smileViewUrl + "?utm_source=site&utm_medium=en&utm_campaign=smileview&utm_content=en-home" %}
 
-<section id="home" class="hero">
-    <div class="container hero-content hero-flex-container">
+<section id="home" class="hero hero-home">
+    <div class="container hero-flex-container">
         <div class="hero-text-content">
             <span class="eyebrow">English-speaking · Palermo Chico, Buenos Aires</span>
             <h1>Invisalign in Buenos Aires, done right.</h1>
-            <p class="hero-lead">Invisible aligners with full digital planning by an Invisalign-certified orthodontist. Premium dentistry in Latin America at a fraction of US prices — and we'll plan around your travel dates.</p>
+            <p class="hero-lead">Invisible aligners with full digital planning by an Invisalign-certified orthodontist. Premium dentistry in Latin America at a fraction of US prices, planned around your travel dates.</p>
 
             <div class="hero-cta-row">
+                <a href="{{ waUrl }}" target="_blank" rel="noopener" class="btn btn-whatsapp-contact btn-lg" data-cta="whatsapp-hero-en"><img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon"> Message us on WhatsApp</a>
                 <a href="#evaluator" class="btn btn-primary btn-lg" data-cta="evaluator-en-hero">👇 Check your bite</a>
                 <a href="{{ smileUrl }}" target="_blank" rel="noopener" class="btn btn-smileview btn-lg" data-cta="smileview-en-hero">✨ Preview your new smile</a>
             </div>
             <p class="hero-microcopy small muted">No email required. 30-second visual test.</p>
         </div>
+        <a href="/en/about/" class="hero-doctor" data-cta="hero-doctor-en">
+            <img src="/img/dani_tkach.jpg" alt="Dr. Daniela Tkach, dentist and orthodontist" width="801" height="783" fetchpriority="high">
+            <span class="hero-doctor-caption"><strong>Dr. Daniela Tkach</strong>{{ site.yearsExperience }} years in practice, {{ site.yearsAligners }} with aligners</span>
+        </a>
     </div>
 
     <div class="container">
-        <div class="trust-strip" aria-label="Credentials">
-            <span><strong>Invisalign</strong> Certified provider</span>
-            <span><strong>{{ site.yearsExperience }}+ years</strong> of clinical experience</span>
-            <span><strong>Palermo Chico, Buenos Aires</strong></span>
-            <a href="{{ site.googleMapsReviewUrl }}" target="_blank" rel="noopener" data-cta="google-reviews-trust-en">
-                <strong>⭐ {{ site.googleRating }}</strong> · {{ site.googleReviewCount }} Google reviews
-            </a>
-        </div>
+        {% include "partials/trust-row.njk" %}
     </div>
 </section>
 
@@ -65,44 +66,31 @@ faqs: []
     <div class="container">
         <span class="eyebrow" style="display:block; text-align:center; margin-bottom: 8px;">More than aligners</span>
         <h2 style="text-align:center;">A full dental portfolio</h2>
-        <p class="section-lead">Dr. Daniela Tkach and an interdisciplinary team. One consultation, all the solutions you might need.</p>
-        <div class="services-grid" style="margin-top: 32px;">
-            <article class="service-card service-flagship">
-                <div class="service-icon">✨</div>
-                <span class="service-badge">Flagship</span>
-                <span class="service-tagline">Our specialty</span>
-                <h3 class="service-title">Invisalign &amp; clear aligners</h3>
-                <p class="service-desc">Digital scan on visit one. Your first set of aligners on visit two. Invisalign-certified planning.</p>
+        <p class="section-lead">Dr. Daniela Tkach and an interdisciplinary team. One consultation, one plan for your whole mouth.</p>
+        <div class="services-grid services-grid-4" style="margin-top: 32px;">
+            <article class="service-card">
+                <div class="service-icon">🔩</div>
+                <h3 class="service-title">Dental implants</h3>
+                <p class="service-desc">Placed by Dr. Tkach. If the neighbors have drifted, we open the space first. Usually two short trips.</p>
+                <a href="/en/dental-implants/" class="service-link" data-cta="home-implants-en">See implants →</a>
             </article>
             <article class="service-card">
                 <div class="service-icon">💎</div>
-                <span class="service-tagline">Aesthetics</span>
-                <h3 class="service-title">Porcelain veneers</h3>
-                <p class="service-desc">Reshape, recolor, or resize your front teeth with minimally invasive porcelain or composite veneers.</p>
-            </article>
-            <article class="service-card">
-                <div class="service-icon">🌟</div>
-                <span class="service-tagline">Brighter smile</span>
-                <h3 class="service-title">Teeth whitening</h3>
-                <p class="service-desc">In-office or take-home whitening kits, tuned for enamel safety and lasting results.</p>
+                <h3 class="service-title">3D veneers</h3>
+                <p class="service-desc">Designed on screen, so you see them before we start.</p>
+                <a href="/en/veneers-and-crowns/" class="service-link" data-cta="home-veneers-en">See veneers →</a>
             </article>
             <article class="service-card">
                 <div class="service-icon">👑</div>
-                <span class="service-tagline">7-day delivery</span>
-                <h3 class="service-title">Porcelain crowns</h3>
-                <p class="service-desc">Digital scan to fitted porcelain crown in a single week — useful for travelers on tight schedules.</p>
+                <h3 class="service-title">Crowns</h3>
+                <p class="service-desc">Lithium disilicate or zirconia, on your own tooth or on an implant.</p>
+                <a href="/en/veneers-and-crowns/#crowns" class="service-link" data-cta="home-crowns-en">See crowns →</a>
             </article>
             <article class="service-card">
-                <div class="service-icon">🔩</div>
-                <span class="service-tagline">Replace missing teeth</span>
-                <h3 class="service-title">Dental implants</h3>
-                <p class="service-desc">Digitally planned, surgeon-placed implants with full prosthetic finish. Multi-stage care coordinated.</p>
-            </article>
-            <article class="service-card">
-                <div class="service-icon">📹</div>
-                <span class="service-tagline">Remote follow-up</span>
-                <h3 class="service-title">Teleconsultation</h3>
-                <p class="service-desc">Continue treatment after you fly home. Video check-ins keep your aligner sequence on track.</p>
+                <div class="service-icon">🪥</div>
+                <h3 class="service-title">General dentistry</h3>
+                <p class="service-desc">A good first stop if you have been on the road for a while.</p>
+                <a href="/en/services/#general" class="service-link" data-cta="home-general-en">See all services →</a>
             </article>
         </div>
     </div>
@@ -112,16 +100,16 @@ faqs: []
     <div class="express-card" style="margin-bottom: 56px;">
         <span class="eyebrow" style="color: var(--accent-warm);">🚀 NomadAligners Express</span>
         <h2 style="margin-bottom: 12px;">Scan today, all your aligners in 5 days</h2>
-        <p style="max-width: 720px;">Built for travelers passing through Buenos Aires. Digital scan on visit one — and on the day-5 pickup you take home <strong>every aligner of your treatment</strong> in a single visit. Fly home with the full kit and keep going with remote video check-ins. No shipping, no return trips during treatment.</p>
+        <p style="max-width: 720px;">Built for travelers passing through Buenos Aires. Digital scan on visit one, and on the day-5 pickup you take home <strong>every aligner of your treatment</strong> in a single visit. Fly home with the full kit and keep going with remote video check-ins. No shipping, no return trips during treatment.</p>
         <ul class="express-steps">
-            <li><strong>Day 1</strong> · Consultation + intraoral digital scan</li>
-            <li><strong>Days 1–5</strong> · 3D planning + priority manufacturing</li>
-            <li><strong>Day 5</strong> · In-person pickup of all aligners</li>
-            <li><strong>After</strong> · Remote video follow-ups from anywhere</li>
+            <li><strong>Day 1</strong> Consultation + intraoral digital scan</li>
+            <li><strong>Days 1–5</strong> 3D planning + priority manufacturing</li>
+            <li><strong>Day 5</strong> In-person pickup of all aligners</li>
+            <li><strong>After</strong> Remote video follow-ups from anywhere</li>
         </ul>
-        {% set waExpressUrl = "https://wa.me/" + site.whatsappNumber + "?text=" + ("Hi, I am traveling through Buenos Aires and would like to know about the NomadAligners Express plan." | urlencode) %}
+        {% set waExpressUrl = "Hi, I'm interested in the NomadAligners Express plan.\nI live in: \nMy dates in Buenos Aires: " | waLink %}
         <div class="cta-row-center" style="justify-content: flex-start; margin-top: 18px;">
-            <a href="{{ waExpressUrl }}" target="_blank" rel="noopener" class="btn btn-primary" data-cta="whatsapp-express-en">Reserve the Express plan</a>
+            <a href="{{ waExpressUrl }}" target="_blank" rel="noopener" class="btn btn-whatsapp-contact" data-cta="whatsapp-express-en"><img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon" loading="lazy"> Ask about Express</a>
         </div>
     </div>
 
@@ -135,22 +123,15 @@ faqs: []
     </ol>
 </section>
 
-<section id="contact" class="contact section-alt">
-    <div class="container">
-        <h2 style="text-align:center;">Plan your visit</h2>
-        <p class="section-lead">No commitment, no pressure. A short consultation gives you a clear plan and price.</p>
-        <div class="cta-row-center cta-row-stack" style="margin-top: 28px;">
-            <a href="{{ smileUrl }}" target="_blank" rel="noopener" class="btn btn-smileview btn-lg" data-cta="smileview-en-contact">✨ Preview your new smile</a>
-            <a href="{{ waUrl }}" target="_blank" rel="noopener" class="btn btn-primary btn-lg" data-cta="whatsapp-en-contact">
-                <img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon" loading="lazy"> WhatsApp Dr. Tkach
-            </a>
-            <a href="mailto:{{ site.email }}?subject=Inquiry%20from%20%5Bcountry%5D" class="btn btn-secondary btn-lg" data-cta="email-en-contact">✉️ Email</a>
-        </div>
+{% include "partials/google-reviews.njk" %}
 
-        <div class="contact-info contact-info-grid">
-            <p>📍 <strong>{{ site.address.full }}</strong></p>
-            <p>📞 <a href="tel:{{ site.phoneTel }}">{{ site.phone }}</a></p>
-            <p>✉️ <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-        </div>
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Plan your visit</h2>
+        <p class="section-lead">Tell us what you need and when you will be in town. No commitment, no pressure: a short consultation gives you a clear plan and price.</p>
+        {% set variant = "contact" %}
+        {% set showSmileView = true %}
+        {% include "partials/cta-buttons.njk" %}
+        {% include "partials/contact-info.njk" %}
     </div>
 </section>

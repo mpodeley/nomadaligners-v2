@@ -1,27 +1,23 @@
 {
   "name": "NomadAligners",
-  "tagline": "Ortodoncia invisible y estética dental en Palermo",
+  "tagline": "Ortodoncia invisible, implantes y estética dental en Palermo",
   "doctorName": "Dra. Daniela Tkach",
   "doctorJobTitle": "Ortodoncista",
-  "yearsExperience": 17,
+  "yearsExperience": 18,
   "baseUrl": "https://nomadaligners.com",
   "defaultLang": "es-AR",
   "ogLocale": "es_AR",
-
   "phone": "+54 9 11 2889 2043",
   "phoneTel": "+541128892043",
   "phoneShort": "11 2889 2043",
   "whatsappNumber": "5491128892043",
-  "whatsappDefaultText": "Hola, quisiera consultar sobre alineadores invisibles.",
-
+  "whatsappDefaultText": "Hola, quiero hacer una consulta. Me interesa: ",
   "email": "hola@nomadaligners.com",
   "emailNote": "Alias en Porkbun → forwarding a carillascastelar@gmail.com",
-
   "docturnoUrl": "https://paciente.docturno.com/agenda/ortodonciafast/tkach-daniela?originType=clinic-page&",
   "smileViewUrl": "https://providerbio-latam.invisalign.com/sv/c22755130",
   "smileViewLabel": "Probá tu nueva sonrisa en 60s",
   "triviaUrl": "https://trivia.nomadaligners.com",
-
   "address": {
     "street": "República de la India 2731",
     "neighborhood": "Palermo Chico",
@@ -30,36 +26,36 @@
     "country": "AR",
     "full": "República de la India 2731, Palermo Chico, Buenos Aires"
   },
-
   "geo": {
     "latitude": -34.5809965,
     "longitude": -58.4164512
   },
-
   "place": {
     "hex": "0x95bcb8abae13d9c5:0x123fde5539a3430",
     "modernId": "TODO_DERIVE_FROM_PLACE_ID_FINDER"
   },
-
   "includesBlanqueamiento": true,
-
   "instagram": [
-    { "handle": "@nomadaligners", "url": "https://www.instagram.com/nomadaligners/" },
-    { "handle": "@smilerunners", "url": "https://www.instagram.com/smilerunners/" }
+    {
+      "handle": "@nomadaligners",
+      "url": "https://www.instagram.com/nomadaligners/"
+    },
+    {
+      "handle": "@smilerunners",
+      "url": "https://www.instagram.com/smilerunners/"
+    }
   ],
-
   "ogImage": "/img/nomad-hero.jpg",
   "themeColor": "#007bff",
-  "siteLastUpdated": "2026-05",
   "siteLastUpdatedISO": "2026-05-10",
-
   "googleMapsShareUrl": "https://maps.app.goo.gl/gfVeAYHje18emCDt7",
   "googleMapsReviewUrl": "https://maps.app.goo.gl/gfVeAYHje18emCDt7",
-  "googleRating": "4.9",
-  "googleReviewCount": "123",
-
+  "googleRating": "4.8",
+  "googleReviewCountOver": "160",
   "gaMeasurementId": null,
-
   "googleSiteVerification": null,
-  "bingSiteVerification": null
+  "bingSiteVerification": null,
+  "yearsAligners": 14,
+  "whatsappDefaultTextEn": "Hi, I'd like to ask about a treatment. I'm interested in: ",
+  "googleRatingCheckedISO": "2026-12-28"
 }

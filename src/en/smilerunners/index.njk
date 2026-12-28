@@ -1,12 +1,15 @@
 ---
 layout: layouts/base.en.njk
 permalink: /en/smilerunners/
+updated: "2026-12-28"
+esUrl: /smilerunners/
+waText: "Hi, I'm a runner and I'd like to know about the SmileRunners program.\nMy next race is: "
 lang: en
 ogLocale: en_US
-title: "SmileRunners — Invisalign for Runners in Buenos Aires"
+title: "SmileRunners: Invisalign for runners in Buenos Aires"
 title_suffix: false
-description: "Invisible aligners program designed for runners. Flexible appointments around your training calendar, video check-ins when you travel, race-day kit. By Dr. Daniela Tkach."
-ogTitle: "SmileRunners — Invisalign for runners | NomadAligners"
+description: "Clear aligners and dental care for runners in Buenos Aires, by Dr. Daniela Tkach, Six Star Finisher. Appointments around your training, video check-ins, race-day kit."
+ogTitle: "SmileRunners: Invisalign for runners | NomadAligners"
 ogDescription: "Aligned smiles for runners. Buenos Aires-based, English-speaking, Invisalign certified."
 hreflang:
   - { lang: "es-AR", url: "/smilerunners/" }
@@ -14,35 +17,39 @@ hreflang:
   - { lang: "x-default", url: "/smilerunners/" }
 faqs:
   - q: "Can I train while wearing the aligners?"
-    a: "Yes. Aligners stay in during training. Many runners report better nasal breathing and less jaw tension under effort."
+    a: "Yes, aligners stay in during training. Water is fine; if you take a gel or a sports drink, rinse with water afterwards."
+  - q: "What about gels and sports drinks?"
+    a: "They are sugary and acidic, and with aligners in they sit against the tooth for longer. For long runs and race day we put together a plan with you: when to wear them, when to take them out, and how to clean them on the go."
   - q: "What about a marathon or multi-day race?"
     a: "We hand you the next sets ahead of time with a change calendar. You travel without breaking your treatment. A rugged travel case is part of the kit."
   - q: "Do I need to pause for race week?"
     a: "No. We schedule refinements and aligner deliveries around your race calendar. You keep training, we adapt."
-  - q: "How does nasal breathing improve?"
-    a: "A balanced bite and arch usually improve lip sealing and nasal breathing. If you mouth-breathe under effort, we may also flag a myofunctional/speech evaluation."
+  - q: "Will aligners make me faster?"
+    a: "We won't promise that. What we do is keep the treatment from costing you training days. If you mouth-breathe or clench while running, we evaluate it and bring in our speech therapist when needed."
+  - q: "Can I run after getting an implant?"
+    a: 'You need to ease off for a few days after placement. With your race calendar in hand we look for a recovery week. More in <a href="/en/dental-implants/">dental implants</a>.'
 ---
-{% set waUrl = "https://wa.me/" + site.whatsappNumber + "?text=" + ("Hi, I am a runner and would like to know about the SmileRunners program." | urlencode) %}
+{% set waUrl = waText | waLink %}
 
 <section class="sr-hero">
     <div class="container sr-hero-inner">
         <span class="sr-bib">01</span>
         <span class="eyebrow sr-eyebrow">SmileRunners · By NomadAligners</span>
         <h1 class="sr-h1">Aligned smiles for those who run</h1>
-        <p class="sr-lead">Invisible orthodontics with a plan built around your training and race calendar. Flexible appointments, video check-ins when you travel, race-day kit. English-speaking practice in Buenos Aires.</p>
+        <p class="sr-lead">A plan built around your training and race calendar by someone who runs too: Dr. Tkach is a <strong>Six Star Finisher</strong>, with all six major world marathons completed. English-speaking practice in Buenos Aires.</p>
         <div class="sr-cta-row">
-            <a href="{{ waUrl }}" target="_blank" rel="noopener" class="btn btn-runner btn-lg" data-cta="whatsapp-smilerunners-en-hero">I'm a runner, tell me more</a>
+            <a href="{{ waUrl }}" target="_blank" rel="noopener" class="btn btn-whatsapp-contact btn-lg" data-cta="whatsapp-smilerunners-en-hero"><img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon" loading="lazy"> I'm a runner, tell me more</a>
             <a href="https://www.instagram.com/smilerunners/" target="_blank" rel="noopener" class="btn btn-secondary-on-dark btn-lg" data-cta="ig-smilerunners-en-hero">📷 @smilerunners</a>
         </div>
     </div>
 </section>
 
 <section class="container" style="padding: 96px 0;">
-    <h2 style="text-align: center; max-width: 700px; margin: 0 auto 12px;">Why bite alignment matters when you run</h2>
-    <p class="section-lead">Three real connections between orthodontics and performance.</p>
+    <h2 style="text-align: center; max-width: 700px; margin: 0 auto 12px;">What we look for in a runner's mouth</h2>
+    <p class="section-lead">Running a lot leaves marks on your teeth too. Most of them can be prevented.</p>
     <div class="sr-why-grid">
-        <div class="sr-why-card"><span class="sr-why-num">01</span><h3>Breathing</h3><p>A well-positioned bite favors lip sealing and sustained nasal breathing — key for endurance work.</p></div>
-        <div class="sr-why-card"><span class="sr-why-num">02</span><h3>Posture &amp; jaw</h3><p>Clenching under effort builds invisible cervical tension. A balanced bite reduces that energy cost.</p></div>
+        <div class="sr-why-card"><span class="sr-why-num">01</span><h3>Gels and sports drinks</h3><p>Sugar and acid for hours, with a dry mouth. That combination favors cavities and enamel wear.</p></div>
+        <div class="sr-why-card"><span class="sr-why-num">02</span><h3>Clenched jaw</h3><p>If you clench in the last few miles, we check for wear, gum health, and bite, and decide whether your teeth need protection.</p></div>
         <div class="sr-why-card"><span class="sr-why-num">03</span><h3>Schedules that work</h3><p>We plan visits and deliveries around your training peaks. No unnecessary pauses in the treatment.</p></div>
     </div>
 </section>
@@ -59,12 +66,12 @@ faqs:
             <li><strong>Club benefits.</strong> Special conditions if you train with a partner club.</li>
         </ul>
         <div class="cta-row-center" style="margin-top: 32px;">
-            <a href="{{ waUrl }}" target="_blank" rel="noopener" class="btn btn-runner btn-lg" data-cta="whatsapp-smilerunners-en-plan">Ask about the SmileRunners plan</a>
+            <a href="{{ waUrl }}" target="_blank" rel="noopener" class="btn btn-whatsapp-contact btn-lg" data-cta="whatsapp-smilerunners-en-plan"><img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon" loading="lazy"> Ask about the SmileRunners plan</a>
         </div>
     </div>
 </section>
 
-<section class="section-alt" style="padding: 80px 0;">
+<section style="padding: 80px 0;">
     <div class="container">
         <h2 style="text-align: center;">Runner-specific FAQ</h2>
         {% for f in faqs %}
@@ -81,8 +88,8 @@ faqs:
         <h2 class="sr-final-h2">Your next race, with a new smile</h2>
         <p>An initial consultation gives you a clear plan. No commitment.</p>
         <div class="cta-row-center cta-row-stack" style="margin-top: 28px;">
+            <a href="{{ waUrl }}" target="_blank" rel="noopener" class="btn btn-whatsapp-contact btn-lg" data-cta="whatsapp-smilerunners-en-final"><img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon" loading="lazy"> I'm a runner, tell me more</a>
             <a href="{{ site.smileViewUrl }}?utm_source=site&utm_medium=cta&utm_campaign=smileview&utm_content=smilerunners-en-final" target="_blank" rel="noopener" class="btn btn-smileview btn-lg" data-cta="smileview-smilerunners-en-final">✨ Preview your new smile</a>
-            <a href="{{ waUrl }}" target="_blank" rel="noopener" class="btn btn-runner btn-lg" data-cta="whatsapp-smilerunners-en-final">I'm a runner, tell me more</a>
             <a href="{{ site.docturnoUrl }}" target="_blank" rel="noopener" class="btn btn-secondary-on-dark btn-lg" data-cta="docturno-smilerunners-en-final">Book a visit</a>
         </div>
     </div>

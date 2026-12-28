@@ -5,6 +5,8 @@
                     <h3 class="footer-col-title">Treatments</h3>
                     <ul>
                         <li><a href="/en/services/">All services</a></li>
+                        <li><a href="/en/dental-implants/">Dental implants</a></li>
+                        <li><a href="/en/veneers-and-crowns/">Veneers and crowns</a></li>
                         <li><a href="/en/#evaluator">Bite check</a></li>
                         <li><a href="/en/smilerunners/">SmileRunners (runners)</a></li>
                     </ul>
@@ -12,9 +14,9 @@
                 <nav class="footer-col" aria-label="Visit Buenos Aires">
                     <h3 class="footer-col-title">Visit</h3>
                     <ul>
-                        <li><a href="{{ site.docturnoUrl }}" target="_blank" rel="noopener">Book a consultation</a></li>
-                        <li><a href="https://wa.me/{{ site.whatsappNumber }}" target="_blank" rel="noopener">WhatsApp Dr. Tkach</a></li>
-                        <li><a href="mailto:{{ site.email }}">Email us</a></li>
+                        <li><a href="{{ (waText or site.whatsappDefaultTextEn) | waLink }}" target="_blank" rel="noopener" data-cta="whatsapp-footer-en">Message us on WhatsApp</a></li>
+                        <li><a href="{{ site.docturnoUrl }}" target="_blank" rel="noopener">Book online</a></li>
+                        <li><a href="{{ site.googleMapsShareUrl }}" target="_blank" rel="noopener" data-cta="maps-footer-en">Find us on Google Maps</a></li>
                     </ul>
                 </nav>
                 <nav class="footer-col" aria-label="Site language">

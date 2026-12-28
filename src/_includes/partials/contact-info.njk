@@ -1,0 +1,6 @@
+{% set isEn = lang === "en" %}
+<div class="contact-info contact-info-grid">
+    <p>📍 <a href="{{ site.googleMapsShareUrl }}" target="_blank" rel="noopener" data-cta="maps-contact{{ '-en' if isEn }}">{{ site.address.full }}</a></p>
+    <p>📞 <a href="tel:{{ site.phoneTel }}">{{ site.phone }}</a></p>
+</div>
+<p class="contact-email small muted">{{ "WhatsApp is the fastest way to reach us. Our email is" if isEn else "Por WhatsApp te contestamos más rápido. Si preferís el correo:" }} <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>

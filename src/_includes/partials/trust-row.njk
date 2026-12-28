@@ -1,8 +1,9 @@
-<div class="trust-strip" aria-label="Credenciales">
-    <span><strong>Invisalign</strong> Provider certificado</span>
-    <span><strong>{{ site.yearsExperience }}+ años</strong> de experiencia</span>
-    <span><strong>Palermo Chico</strong> · CABA + Zona Norte + Interior</span>
-    <a href="{{ site.googleMapsReviewUrl }}" target="_blank" rel="noopener" data-cta="google-reviews-trust">
-        <strong>⭐ {{ site.googleRating }}</strong> · {{ site.googleReviewCount }} reseñas en Google
+{% set isEn = lang === "en" %}
+<div class="trust-strip" aria-label="{{ 'Credentials' if isEn else 'Credenciales' }}">
+    <a href="{{ site.googleMapsReviewUrl }}" target="_blank" rel="noopener" data-cta="google-reviews-trust{{ '-en' if isEn }}">
+        <strong>⭐ {{ site.googleRating }}</strong> {{ (site.googleReviewCountOver + "+ Google reviews") if isEn else ("+" + site.googleReviewCountOver + " reseñas en Google") }}
     </a>
+    <span><strong>{{ site.yearsExperience }} {{ "years" if isEn else "años" }}</strong> {{ "of clinical experience" if isEn else "de experiencia" }}</span>
+    <span><strong>Invisalign</strong> {{ "certified provider" if isEn else "Provider certificado" }}</span>
+    <span><strong>Palermo Chico</strong> {{ "Buenos Aires" if isEn else "CABA + Zona Norte + Interior" }}</span>
 </div>

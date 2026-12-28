@@ -1,0 +1,19 @@
+{# Rating and count come from site.json (checked by hand); the embedded card on
+   the right is Google's own and always shows the live figures. #}
+{% set isEn = lang === "en" %}
+<section id="{{ 'reviews' if isEn else 'testimonios' }}" class="testimonials section-alt">
+    <div class="container google-reviews">
+        <div class="google-reviews-text">
+            <h2>{{ "What our patients say" if isEn else "Lo que dicen nuestros pacientes" }}</h2>
+            <p class="google-score">⭐ <strong>{{ site.googleRating }}</strong> <span>{{ "out of 5" if isEn else "de 5" }}</span></p>
+            <p>{{ ("More than " + site.googleReviewCountOver + " Google reviews, written by patients and open for anyone to read. We are listed there as") if isEn else ("Más de " + site.googleReviewCountOver + " reseñas en Google, escritas por pacientes y a la vista de cualquiera. Ahí figuramos como") }} <strong>Estética Dental y Ortodoncia</strong>.</p>
+            <div class="google-reviews-actions">
+                <a href="{{ site.googleMapsReviewUrl }}" target="_blank" rel="noopener" class="btn btn-primary" data-cta="google-reviews-all{{ '-en' if isEn }}">{{ "Read the reviews on Google" if isEn else "Leer las reseñas en Google" }}</a>
+                {% for ig in site.instagram %}<a href="{{ ig.url }}" target="_blank" rel="noopener" class="ig-chip" data-cta="ig-reviews-{{ loop.index }}{{ '-en' if isEn }}">📷 {{ ig.handle }}</a>{% endfor %}
+            </div>
+        </div>
+        <div class="map-widget">
+            <iframe title="{{ 'Our practice on Google Maps' if isEn else 'El consultorio en Google Maps' }}" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.9698465565392!2d-58.416592967441325!3d-34.58108672973736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f11.1!3m3!1m2!1s0x95bcb8abae13d9c5%3A0x123fde5539a3430!2sest%C3%A9tica%20dental%20y%20ortodoncia!5e0!3m2!1s{{ 'en' if isEn else 'es-419' }}!2sar!4v1743706829492!5m2!1s{{ 'en' if isEn else 'es-419' }}!2sar" width="100%" height="400" style="border:0; display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</section>

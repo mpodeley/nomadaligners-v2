@@ -1,0 +1,18 @@
+{# Always-visible WhatsApp: pill on desktop, bottom bar on mobile.
+   Page front matter: `waText` (message) and `hideSmileView` (pages where the
+   Invisalign preview makes no sense, e.g. implants). #}
+{% set isEn = lang === "en" %}
+{% set waHref = (waText or (site.whatsappDefaultTextEn if isEn else site.whatsappDefaultText)) | waLink %}
+<a href="{{ waHref }}" target="_blank" rel="noopener" class="wa-float" data-cta="whatsapp-float{{ '-en' if isEn }}">
+    <img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon"> {{ "Message us on WhatsApp" if isEn else "Escribinos por WhatsApp" }}
+</a>
+<div class="sticky-cta-mobile" aria-label="{{ 'Quick actions' if isEn else 'Acciones rápidas' }}">
+    <a href="{{ waHref }}" target="_blank" rel="noopener" class="cta-wa" data-cta="whatsapp-sticky-mobile{{ '-en' if isEn }}">
+        <img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon"> {{ ("Message us on WhatsApp" if isEn else "Escribinos por WhatsApp") if hideSmileView else "WhatsApp" }}
+    </a>
+    {% if not hideSmileView %}
+    <a href="{{ site.smileViewUrl }}?utm_source=site&utm_medium=sticky&utm_campaign=smileview&utm_content=sticky-mobile{{ '-en' if isEn }}" target="_blank" rel="noopener" class="cta-sv" data-cta="smileview-sticky-mobile{{ '-en' if isEn }}">
+        ✨ {{ "Preview your smile" if isEn else "Tu nueva sonrisa" }}
+    </a>
+    {% endif %}
+</div>

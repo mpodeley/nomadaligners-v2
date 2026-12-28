@@ -1,42 +1,65 @@
 ---
 layout: layouts/seo-page.njk
 permalink: /nosotros/
-title: "Dra. Daniela Tkach — Ortodoncista UBA, Invisalign Provider"
-description: "Dra. Daniela Tkach — Especialista en Ortodoncia y Ortopedia Funcional (CAO). UBA. Matrícula Nacional 33.276. Invisalign certified. 17+ años de experiencia clínica en Buenos Aires."
+updated: "2026-12-28"
+enUrl: /en/about/
+hideSmileView: true
+waText: "Hola, quiero coordinar una consulta con la Dra. Tkach. Me interesa: "
+hreflang:
+  - { lang: "es-AR", url: "/nosotros/" }
+  - { lang: "en", url: "/en/about/" }
+  - { lang: "x-default", url: "/nosotros/" }
+title: "Dra. Daniela Tkach, ortodoncista e implantes en Palermo"
+description: "Dra. Daniela Tkach: odontóloga UBA, especialista en Ortodoncia y Ortopedia Funcional, 18 años de profesión y 14 con alineadores. Implantes y estética dental en Palermo. M.N. 33.276."
 h1: Dra. Daniela Tkach
-lead: "Especialista en Ortodoncia y Ortopedia Funcional. UBA. 17+ años de experiencia clínica. Invisalign Certified Provider."
+lead: "Odontóloga de la UBA y especialista en Ortodoncia y Ortopedia Funcional. Hace 18 años que atiende pacientes, 14 de ellos trabajando con alineadores."
 subLead: "Matrícula Nacional 33.276 · Matrícula Provincial 32.846 · Miembro ALADO, SEDO, SAO"
 faqs:
   - q: "¿Atienden solo en Palermo?"
     a: "La atención clínica es en Palermo (CABA). Recibimos pacientes de Zona Norte y, según el caso, combinamos controles presenciales con teleconsulta."
   - q: "¿Hacen odontología general además de ortodoncia?"
-    a: "Sí, y trabajamos con especialidades dentro del consultorio para un abordaje integral."
+    a: 'Sí. La Dra. Tkach hace odontología general, <a href="/implantes-dentales/">implantes</a> y <a href="/carillas-y-coronas/">carillas y coronas</a>. Para encías y fonoaudiología se suman especialistas del equipo.'
   - q: "¿En qué sistemas de alineadores está certificada?"
     a: "Invisalign (certificación 2026), Keep Smiling, Line Up y All Right. Eso permite elegir el sistema adecuado para cada caso clínico y presupuesto."
 ---
-<section class="container cv-actions-row" style="padding: 1.5rem 0 0;">
-    <a href="#" class="btn btn-secondary" id="cv-print-btn" onclick="window.print(); return false;">📄 Descargar CV en PDF</a>
-    <a href="mailto:{{ site.email }}" class="btn-text-link">Pedir CV firmado por email</a>
+<section class="section-alt">
+    <div class="container about-flex">
+        <img src="/img/dani_tkach.jpg" alt="Dra. Daniela Tkach" class="about-photo" width="801" height="783">
+        <div>
+            <h2>Una boca, un solo plan</h2>
+            <p>Su base es la ortodoncia. Con los años sumó implantes, carillas y coronas, porque muchos pacientes necesitan las dos cosas y es más simple cuando alguien mira la boca entera.</p>
+            <p>Sigue estudiando: hoy cursa la especialización en Prótesis Bucomaxilofacial y participa todos los años de cursos y congresos, acá y afuera.</p>
+            <p>Fuera del consultorio corre maratones: es <strong>Six Star Finisher</strong> y armó <a href="/smilerunners/">SmileRunners</a>, el programa para pacientes que entrenan.</p>
+        </div>
+    </div>
+    <div class="container" style="margin-top: 40px;">
+        {% include "partials/doctor-facts.njk" %}
+    </div>
 </section>
 
-<article class="cv container" style="padding: 2.5rem 0 1rem;">
+<section class="container cv-actions-row" style="padding-top: 3rem; padding-bottom: 0;">
+    <button type="button" class="btn btn-secondary" id="cv-print-btn" onclick="window.print()">📄 Descargar CV en PDF</button>
+    <a href="{{ 'Hola, quisiera pedir el CV firmado de la Dra. Tkach.' | waLink }}" target="_blank" rel="noopener" class="btn-text-link" data-cta="whatsapp-cv">Pedir CV firmado por WhatsApp</a>
+</section>
+
+<article class="cv container" style="padding-top: 1rem; padding-bottom: 1rem;">
 
     <section class="cv-section">
         <h2>Perfil profesional</h2>
-        <p>Odontóloga especializada en Ortodoncia y Ortopedia Funcional con más de 17 años de experiencia. Formación avanzada en ortodoncia digital, sistemas de alineadores invisibles (Invisalign, Keep Smiling, Line Up, All Right), implantología oral y armonización orofacial. Comprometida con la actualización profesional continua y la incorporación de tecnologías digitales en la práctica clínica.</p>
+        <p>Odontóloga especializada en Ortodoncia y Ortopedia Funcional, con {{ site.yearsExperience }} años de experiencia. Formación en ortodoncia digital, sistemas de alineadores invisibles (Invisalign, Keep Smiling, Line Up, All Right), implantología oral, estética dental y armonización orofacial.</p>
     </section>
 
     <section class="cv-section">
         <h2>Formación académica</h2>
         <ul class="cv-list">
             <li>
+                <strong>Especialización en Prótesis Bucomaxilofacial</strong>. <em>En curso</em>.
+            </li>
+            <li>
                 <strong>Especialista en Ortodoncia y Ortopedia Funcional de los Maxilares</strong> — Círculo Argentino de Odontología (CAO). <em>Diciembre 2013</em>.
             </li>
             <li>
-                <strong>Odontóloga</strong> — Facultad de Odontología, Universidad de Buenos Aires (UBA). <em>Egresada 5 de diciembre de 2008. Promedio 7.</em>
-            </li>
-            <li>
-                Ciclo Básico Común (CBC) — Universidad de Buenos Aires (UBA), 2002. Promedio 8.
+                <strong>Odontóloga</strong> — Facultad de Odontología, Universidad de Buenos Aires (UBA). <em>Egresada el 5 de diciembre de 2008</em>.
             </li>
         </ul>
     </section>
@@ -154,19 +177,20 @@ faqs:
 </article>
 
 <section class="container" style="padding: 3rem 0 1rem;">
-    <h2>Especialidades del consultorio</h2>
-    <ul class="about ul">
+    <h2 style="text-align:left">Especialidades del consultorio</h2>
+    <ul>
         <li><img src="/img/icon-check.svg" alt="check"> Ortodoncia invisible con alineadores</li>
+        <li><img src="/img/icon-check.svg" alt="check"> Implantes dentales, carillas, coronas y rehabilitación</li>
         <li><img src="/img/icon-check.svg" alt="check"> Odontología general</li>
-        <li><img src="/img/icon-check.svg" alt="check"> Rehabilitación, periodoncia, implantología (con equipo)</li>
+        <li><img src="/img/icon-check.svg" alt="check"> Periodoncia y fonoaudiología, con especialistas del equipo</li>
     </ul>
 </section>
 
 <section class="container" style="padding: 2rem 0 3rem;">
-    <h2>Ubicación y turnos</h2>
+    <h2 style="text-align:left">Ubicación y turnos</h2>
     <p><strong>Dirección:</strong> {{ site.address.full }}</p>
     <p class="muted">Pacientes de Zona Norte: te armamos un esquema cómodo con pocas visitas presenciales. <a href="/alineadores-invisibles-zona-norte/">Ver guía</a>.</p>
-    <p><a href="https://www.google.com/maps/search/?api=1&query=Rep%C3%BAblica+de+la+India+2731%2C+Buenos+Aires" target="_blank" rel="noopener">(Ver en Google Maps)</a></p>
+    <p><a href="{{ site.googleMapsShareUrl }}" target="_blank" rel="noopener">(Ver en Google Maps)</a></p>
 </section>
 
 <script type="application/ld+json">
@@ -177,11 +201,10 @@ faqs:
   "givenName": "Daniela Sofía",
   "familyName": "Tkach",
   "jobTitle": "Especialista en Ortodoncia y Ortopedia Funcional",
-  "description": "Odontóloga especialista en Ortodoncia y Ortopedia Funcional con 17+ años de experiencia. Invisalign Certified Provider.",
+  "description": "Odontóloga especialista en Ortodoncia y Ortopedia Funcional con {{ site.yearsExperience }} años de experiencia. Invisalign Certified Provider.",
   "image": "{{ site.baseUrl }}/img/dani_tkach.jpg",
   "url": "{{ site.baseUrl }}/nosotros/",
   "telephone": "{{ site.phone }}",
-  "email": "{{ site.email }}",
   "worksFor": { "@id": "{{ site.baseUrl }}#dentist" },
   "workLocation": {
     "@type": "Place",
@@ -222,7 +245,7 @@ faqs:
     "Invisalign", "Ortodoncia invisible", "Alineadores transparentes",
     "Ortodoncia digital", "Sistema Damon", "Ortodoncia lingual",
     "Microimplantes", "Ortopedia funcional de los maxilares",
-    "Carillas dentales", "Armonización orofacial"
+    "Implantes dentales", "Carillas dentales", "Coronas dentales", "Armonización orofacial"
   ],
   "sameAs": [
     "https://providerbio-latam.invisalign.com/sv/c22755130"

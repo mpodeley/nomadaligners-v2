@@ -33,6 +33,23 @@ fricción en vez de inflarla — `src/index.njk:43`, *"No te pedimos email. Es u
 - Nada de promesas clínicas sin respaldo: es un sitio de salud. Los tratamientos se describen,
   no se garantizan.
 
+## WhatsApp y reseñas
+
+- WhatsApp es el canal principal: va primero en todos los bloques de botones, después Docturno
+  (turnos) y el correo queda como dato chico (los mails terminan en spam).
+- El mensaje precargado sale de `waText` en el front matter de cada página y pasa por el filtro
+  `waLink`. Página nueva = `waText` propio. `hideSmileView: true` donde la simulación de Invisalign
+  no aplica (implantes, carillas).
+- Puntaje de Google: a mano en `src/_data/site.json` (`googleRating`, `googleRatingCheckedISO`). La
+  cantidad va redondeada para abajo (`googleReviewCountOver`, "más de 160") porque el mapa embebido
+  muestra el número exacto en vivo al lado y no tienen que contradecirse.
+- **No se publican reseñas redactadas ni resumidas por nosotros.** Tampoco `aggregateRating` ni
+  `Review` en el JSON-LD: Google no muestra estrellas de un negocio que se reseña a sí mismo. La
+  ley 17.132 (art. 30) prohíbe publicar cartas de agradecimiento de pacientes y anunciar plazos,
+  tipos o precios de prótesis: ante la duda, preguntar antes de publicar.
+- Implantes: los coloca la Dra. Tkach. No se publica la cantidad de implantes ni "amplia experiencia".
+- `gaMeasurementId` en `site.json` prende GA4; cada toque de WhatsApp cuenta como `generate_lead`.
+
 ## Lint
 
 ```bash

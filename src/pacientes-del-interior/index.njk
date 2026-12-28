@@ -1,48 +1,85 @@
 ---
 layout: layouts/seo-page.njk
 permalink: /pacientes-del-interior/
-title: "Alineadores invisibles para pacientes del interior"
-description: "Ortodoncia invisible para pacientes de Neuquén, Córdoba, Mendoza, Salta y todo el interior. Workflow remoto con dentista local + visitas en Palermo + teleconsulta."
+updated: "2026-12-28"
+waText: "Hola, quiero atenderme en NomadAligners y vivo lejos.\nVivo en: \nMe interesa: \nVoy a estar en Buenos Aires del: "
+title: "Dentista para viajeros y pacientes del interior"
+description: "Alineadores, implantes y estética dental para nómades, viajeros y pacientes del interior. Pocas visitas en Palermo y seguimiento por teleconsulta. Consultá por WhatsApp."
 h1: Tu tratamiento desde donde estés
-lead: "Si vivís fuera de Buenos Aires no tenés que mudarte para tener una sonrisa alineada. Coordinamos con dentistas de tu ciudad para escaneo y controles, y resolvemos el resto a distancia."
-subLead: 'Ideal para pacientes de <strong>Neuquén, Córdoba, Mendoza, Salta, Rosario, Bariloche</strong> y otras ciudades del interior.'
+lead: "Si vivís fuera de Buenos Aires o estás de paso, armamos el tratamiento para que vengas lo justo: pocas visitas en Palermo y el resto por teleconsulta."
+subLead: 'Para nómades digitales, viajeros y pacientes de <strong>Neuquén, Córdoba, Mendoza, Salta, Rosario, Bariloche</strong> y otras ciudades.'
+ctaTitle: "Contanos dónde vivís"
+ctaSubtitle: "Con tu ciudad, el motivo y tus fechas ya podemos orientarte. Te respondemos en el día."
 faqs:
   - q: "¿Cómo funciona el tratamiento si vivo en el interior?"
-    a: "Con NomadAligners Express: venís a Buenos Aires unos pocos días. En la primera visita hacemos el escaneo digital y en la entrega del día 5 te llevás <strong>todos los alineadores del tratamiento</strong>. Volvés a tu ciudad y seguimos por teleconsulta — sin viajes intermedios."
+    a: "Con NomadAligners Express: venís a Buenos Aires unos pocos días. En la primera visita hacemos el escaneo digital y en la entrega del día 5 te llevás <strong>todos los alineadores del tratamiento</strong>. Volvés a tu ciudad y seguimos por teleconsulta, sin viajes intermedios."
   - q: "¿Y si rompo un attachment o necesito un ajuste?"
-    a: "Por teleconsulta evaluamos qué necesitás. Para issues menores trabajamos con dentistas socios en algunas ciudades del interior; para ajustes mayores coordinamos una visita corta a CABA con anticipación."
+    a: "Por teleconsulta evaluamos qué necesitás. Para arreglos menores trabajamos con dentistas socios en algunas ciudades del interior; para ajustes mayores coordinamos una visita corta a CABA con anticipación."
   - q: "¿Cuántas veces tengo que viajar a Buenos Aires?"
     a: "Idealmente solo al inicio (escaneo + entrega de todos los alineadores en 5 días). Si tu caso requiere refinamientos al final, sumamos una visita más al cierre. El resto se maneja por teleconsulta."
   - q: "¿En qué ciudades tienen dentistas socios para emergencias?"
     a: "Vamos sumando dentistas en plazas con alta demanda. Contanos en qué ciudad estás y te decimos si ya tenemos socio o te orientamos."
   - q: "¿Hacen envíos de alineadores a domicilio?"
-    a: "No. Los alineadores se retiran en el consultorio en la entrega del día 5. Te llevás todos los del tratamiento en una sola entrega — sin envíos por correo ni costos de logística."
+    a: "No. Los alineadores se retiran en el consultorio en la entrega del día 5. Te llevás todos los del tratamiento en una sola entrega, sin envíos por correo ni costos de logística."
+  - q: "¿También puedo hacerme un implante o carillas viajando?"
+    a: 'Sí. Un <a href="/implantes-dentales/">implante</a> se suele dividir en dos viajes. Para <a href="/carillas-y-coronas/">carillas y coronas</a> depende de cuántas piezas sean y de cuántos días te quedes. Mandanos tus fechas y lo planificamos.'
   - q: "¿Soy candidato si vivo lejos?"
     a: "La mayoría de casos sí. La excepción son los muy complejos que requieren ajustes presenciales frecuentes. Lo definimos en la consulta inicial (presencial o teleconsulta)."
 ---
-{% set waText = "Hola, vivo en el interior y quiero saber más sobre el plan SmileRunners para mi ciudad." | urlencode %}
-{% set waUrl = "https://wa.me/" + site.whatsappNumber + "?text=" + waText %}
 
 <section class="container express-banner" style="padding: 3rem 0 3.5rem;">
     <div class="express-card">
         <span class="eyebrow" style="color: var(--accent-warm);">🚀 NomadAligners Express</span>
         <h2 style="margin-bottom: 12px;">Escaneo hoy, todos tus alineadores en 5 días</h2>
-        <p style="max-width: 720px;">Para viajeros y pacientes en tránsito por Buenos Aires. Hacés el escaneo digital en tu primera visita y, en la entrega del día 5, te llevás <strong>todos los alineadores del tratamiento</strong> en una sola entrega. Volvés a tu ciudad con todo lo necesario y seguimos por teleconsulta — sin envíos ni viajes intermedios.</p>
+        <p style="max-width: 720px;">Para viajeros y pacientes en tránsito por Buenos Aires. Hacés el escaneo digital en tu primera visita y, en la entrega del día 5, te llevás <strong>todos los alineadores del tratamiento</strong> en una sola entrega. Volvés a tu ciudad con todo lo necesario y seguimos por teleconsulta, sin envíos ni viajes intermedios.</p>
         <ul class="express-steps">
-            <li><strong>Día 1</strong> · Consulta + escaneo digital intraoral</li>
-            <li><strong>Día 1–5</strong> · Planificación 3D + fabricación priorizada</li>
-            <li><strong>Día 5</strong> · Entrega presencial de todos tus alineadores</li>
-            <li><strong>Después</strong> · Teleconsulta desde donde estés</li>
+            <li><strong>Día 1</strong> Consulta + escaneo digital intraoral</li>
+            <li><strong>Día 1–5</strong> Planificación 3D + fabricación priorizada</li>
+            <li><strong>Día 5</strong> Entrega presencial de todos tus alineadores</li>
+            <li><strong>Después</strong> Teleconsulta desde donde estés</li>
         </ul>
-        {% set waExpressUrl = "https://wa.me/" + site.whatsappNumber + "?text=" + ("Hola, estoy de paso por Buenos Aires y me interesa el plan NomadAligners Express." | urlencode) %}
+        {% set waExpressUrl = "Hola, me interesa el plan NomadAligners Express.\nVivo en: \nVoy a estar en Buenos Aires del: " | waLink %}
         <div class="cta-row-center" style="justify-content: flex-start; margin-top: 18px;">
-            <a href="{{ waExpressUrl }}" target="_blank" rel="noopener" class="btn btn-primary" data-cta="whatsapp-express">Reservar plan Express</a>
+            <a href="{{ waExpressUrl }}" target="_blank" rel="noopener" class="btn btn-whatsapp-contact" data-cta="whatsapp-express"><img src="/img/WhatsApp.svg" alt="" class="whatsapp-icon" loading="lazy"> Consultar plan Express</a>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="container">
+        <h2>Qué se puede hacer en cada viaje</h2>
+        <p class="section-lead">Contanos tus fechas antes de sacar los pasajes y armamos el calendario con vos.</p>
+        <div class="trip-grid">
+            <div class="info-card">
+                <span class="trip-tag">En un viaje</span>
+                <ul>
+                    <li>Alineadores con el plan Express: escaneo y entrega en 5 días</li>
+                    <li>Blanqueamiento, limpieza y controles</li>
+                    <li>Evaluación completa, con un plan para llevarte</li>
+                </ul>
+            </div>
+            <div class="info-card">
+                <span class="trip-tag">En dos viajes</span>
+                <ul>
+                    <li>Implante: colocación en el primero, corona en el segundo</li>
+                    <li>Entre uno y otro, unos meses de espera y teleconsulta</li>
+                </ul>
+                <a href="/implantes-dentales/" class="service-link">Ver implantes →</a>
+            </div>
+            <div class="info-card">
+                <span class="trip-tag">Según tus fechas</span>
+                <ul>
+                    <li>Carillas y coronas: depende de cuántas piezas sean</li>
+                    <li>Rehabilitaciones grandes, por etapas</li>
+                </ul>
+                <a href="/carillas-y-coronas/" class="service-link">Ver carillas y coronas →</a>
+            </div>
         </div>
     </div>
 </section>
 
 <section class="container" style="padding: 3.5rem 0;">
-    <h2 style="text-align:left">Cómo es el workflow paso a paso</h2>
+    <h2 style="text-align:left">El plan Express, paso a paso</h2>
     <ol class="process-steps">
         <li><span class="process-step-num">1</span><strong>Consulta inicial</strong><p>Por WhatsApp o teleconsulta antes de viajar. Vemos tu caso, expectativas y confirmamos que sos candidato/a.</p></li>
         <li><span class="process-step-num">2</span><strong>Visita a Buenos Aires (día 1)</strong><p>Escaneo digital intraoral en el consultorio de Palermo Chico. Te quedás los días que necesites.</p></li>
@@ -60,13 +97,4 @@ faqs:
         <li><img src="/img/icon-check.svg" alt="check"> Compromiso con las teleconsultas mensuales una vez en casa</li>
         <li><img src="/img/icon-check.svg" alt="check"> Idealmente, un dentista de cabecera en tu ciudad para emergencias menores (si no, te orientamos)</li>
     </ul>
-</section>
-
-<section class="container" style="padding: 3.5rem 0;">
-    <h2 style="text-align:left">Contanos dónde vivís</h2>
-    <p>El primer paso es saber tu ciudad y motivo. Te respondemos en el día con los próximos pasos.</p>
-    <div class="cta-row-center cta-row-stack" style="margin-top: 24px;">
-        <a href="{{ waUrl }}" target="_blank" rel="noopener" class="btn btn-primary btn-lg" data-cta="whatsapp-interior-form">📱 Escribime por WhatsApp</a>
-        <a href="mailto:{{ site.email }}?subject=Interesado%20desde%20el%20interior&body=Hola%2C%0A%0AVivo%20en%20%5Btu%20ciudad%5D.%0AMotivo%20de%20consulta%3A%20%5Btu%20caso%5D.%0A%C2%BFTen%C3%A9s%20dentista%20de%20cabecera%3F%20%5Bs%C3%AD%2Fno%5D%0A%0AGracias!" class="btn btn-secondary btn-lg" data-cta="email-interior-form">✉️ Mandame un mail</a>
-    </div>
 </section>

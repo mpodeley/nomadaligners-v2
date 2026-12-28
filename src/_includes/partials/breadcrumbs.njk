@@ -1,11 +1,14 @@
 {% if page.url and page.url !== "/" and h1 %}
-<nav class="breadcrumbs-nav" aria-label="Migas de pan">
+{% set isEn = lang === "en" %}
+<nav class="breadcrumbs-nav" aria-label="{{ 'Breadcrumb' if isEn else 'Migas de pan' }}">
     <div class="container breadcrumbs-row">
         <ol>
-            <li><a href="/">Inicio</a></li>
+            <li><a href="{{ '/en/' if isEn else '/' }}">{{ "Home" if isEn else "Inicio" }}</a></li>
+            {% if parent %}<li><a href="{{ parent.url }}">{{ parent.label }}</a></li>{% endif %}
             <li aria-current="page">{{ h1 }}</li>
         </ol>
-        <p class="page-updated"><time datetime="{{ site.siteLastUpdatedISO }}">Actualizado {{ site.siteLastUpdated }}</time></p>
+        {% set updatedISO = updated or site.siteLastUpdatedISO %}
+        <p class="page-updated"><time datetime="{{ updatedISO }}">{{ "Updated" if isEn else "Actualizado en" }} {{ updatedISO | monthYear("en" if isEn else "es") }}</time></p>
     </div>
 </nav>
 {% endif %}

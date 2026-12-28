@@ -2,6 +2,10 @@
 
 Sitio estático (HTML/CSS/JS) listo para GitHub Pages + dominio propio.
 
+Generado con Eleventy: `npm ci && npm run dev` para verlo en local, `npm run build` para armarlo
+en `_site/`. Cada push a `main` publica en GitHub Pages. El `sitemap.xml` se genera solo; la fecha
+de cada página sale de `updated` en su front matter.
+
 ## Estructura
 
 - `/index.html` — Home (lead + evaluador)
@@ -15,6 +19,7 @@ Sitio estático (HTML/CSS/JS) listo para GitHub Pages + dominio propio.
   - `/invisalign-vs-alineadores/`
   - `/teleconsulta-ortodoncia/`
   - `/nosotros/`
+  - `/servicios/`, `/implantes-dentales/`, `/carillas-y-coronas/` (y sus versiones en `/en/`)
 - Páginas de pacientes (bloqueadas para SEO por `robots.txt` y `noindex`):
   - `/blanqueamiento.html`
   - `/contenciones.html`
@@ -30,15 +35,15 @@ Sitio estático (HTML/CSS/JS) listo para GitHub Pages + dominio propio.
 ## Desarrollo local
 
 ```bash
-python3 -m http.server 8000
+npm ci
+npm run dev
 ```
 
 Abrir:
-- `http://localhost:8000/`
+- `http://localhost:8080/`
 
 ## Deploy
 
-1. Subir al repo (GitHub)
-2. GitHub Pages: configurar la carpeta raíz del repo
-3. Mantener `CNAME` si usás dominio propio
+Push a `main`: el workflow `.github/workflows/build.yml` arma el sitio y lo publica en GitHub Pages.
+El dominio sale de `src/static/CNAME`.
 
