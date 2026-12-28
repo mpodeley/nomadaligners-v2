@@ -3,7 +3,7 @@
     {
       "key": "ortodoncia",
       "title": "Ortodoncia",
-      "lead": "Lo que hacemos todos los días, con seguimiento presencial y a distancia.",
+      "lead": "Lo que hacemos todos los días, con controles en Palermo.",
       "items": [
         {
           "key": "alineadores",
@@ -30,7 +30,7 @@
           "key": "teleconsulta",
           "title": "Teleconsulta",
           "tagline": "Seguimiento remoto",
-          "description": "Controles por video para pacientes que viajan o viven lejos. Funciona en combinación con visitas presenciales.",
+          "description": "Controles de ortodoncia por video para semanas complicadas o si vivís lejos. Se combinan con visitas presenciales.",
           "icon": "📹",
           "link": "/teleconsulta-ortodoncia/",
           "linkText": "Cómo funciona",

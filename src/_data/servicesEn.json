@@ -3,13 +3,13 @@
     {
       "key": "orthodontics",
       "title": "Orthodontics",
-      "lead": "What we do every day, with in-person and remote follow-up.",
+      "lead": "What we do every day, with check-ups in Palermo.",
       "items": [
         {
           "key": "aligners",
           "title": "Invisalign & clear aligners",
           "tagline": "Our specialty",
-          "description": "Invisalign-certified planning, digital scan on your first visit, your first set of aligners on the second. Remote follow-ups while you travel.",
+          "description": "Invisalign-certified planning, digital scan on your first visit, your first set of aligners on the second. Check-ups in person, and by video when the case allows it.",
           "icon": "✨",
           "flagship": true,
           "link": "/en/#evaluator",
@@ -22,15 +22,15 @@
           "tagline": "For travelers and nomads",
           "description": "Digital scan and priority manufacturing: on the day-5 pickup you take home every aligner of your treatment. Video follow-ups after you fly home, with no shipping involved.",
           "icon": "🚀",
-          "link": "/en/#process",
+          "link": "/en/#express",
           "linkText": "See the plan",
           "waText": "Hi, I'm interested in the NomadAligners Express plan. My dates in Buenos Aires are: "
         },
         {
           "key": "teleconsultation",
           "title": "Teleconsultation",
-          "tagline": "After you fly home",
-          "description": "Continue treatment from anywhere. Video check-ins, refinements coordinated remotely, and a schedule for switching to each new aligner.",
+          "tagline": "Remote check-ins",
+          "description": "Orthodontic follow-up for busy weeks or when you are away. Video check-ins, refinements coordinated remotely, and a schedule for switching to each new aligner.",
           "icon": "📹",
           "link": null,
           "waText": "Hi, I'd like to schedule a video consultation. I live in: "

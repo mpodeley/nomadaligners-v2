@@ -47,6 +47,10 @@ fricción en vez de inflarla — `src/index.njk:43`, *"No te pedimos email. Es u
   `Review` en el JSON-LD: Google no muestra estrellas de un negocio que se reseña a sí mismo. La
   ley 17.132 (art. 30) prohíbe publicar cartas de agradecimiento de pacientes y anunciar plazos,
   tipos o precios de prótesis: ante la duda, preguntar antes de publicar.
+- No se cuenta que la Dra. Tkach corre (queda para Instagram). SmileRunners sigue como programa.
+- La teleconsulta es para ortodoncia: no se ofrece seguimiento por video de implantes.
+- El público principal son los pacientes locales (CABA y Zona Norte). Los viajeros tienen su página
+  y un bloque en la home, después de las reseñas.
 - Implantes: los coloca la Dra. Tkach. No se publica la cantidad de implantes ni "amplia experiencia".
 - `gaMeasurementId` en `site.json` prende GA4; cada toque de WhatsApp cuenta como `generate_lead`.
 
